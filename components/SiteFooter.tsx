@@ -20,7 +20,6 @@ export default function SiteFooter() {
           <Link href="/pricing" className="block hover:text-white">Pricing</Link>
           <Link href="/start-a-matter" className="block hover:text-white">Start a Matter</Link>
           <Link href="/terms" className="block hover:text-white">Terms of Engagement</Link>
-          <Link href="/documents" className="block hover:text-white">Documents</Link>
         </div>
       </div>
       <p className="border-t border-white/15 px-6 py-5 text-center text-xs text-white/60">{site.disclaimer}</p>
