@@ -11,8 +11,8 @@ const tiers = [
   { service: "Property agreement", includes: "Drafting or review of sale, purchase or lease terms", basis: "Fixed fee", fee: "From $600" },
   { service: "Contract drafting", includes: "Drafting a private contract to your instructions", basis: "Fixed fee", fee: "From $250" },
   { service: "Contract review", includes: "Written review with risks and suggested changes", basis: "Hourly", fee: "$175 per hour" },
-  { service: "Oath or affidavit", includes: "Administering the oath and witnessing the signature", basis: "Per document", fee: "$200" },
-  { service: "Notarial certification", includes: "Attestation of a document", basis: "Per document", fee: "$200" },
+  { service: "Oath or affidavit", includes: "Administering the oath and witnessing the signature", basis: "Per document", fee: "$100" },
+  { service: "Notarial certification", includes: "Attestation of a document", basis: "Per document", fee: "$100" },
 ];
 
 export default function Pricing() {

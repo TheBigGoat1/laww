@@ -19,7 +19,6 @@ export const nav = [
   { href: "/practice", label: "Practice Areas" },
   { href: "/process", label: "How It Works" },
   { href: "/pricing", label: "Pricing" },
-  { href: "/insights", label: "Insights" },
   { href: "/start-a-matter", label: "Start a Matter" },
   { href: "/documents", label: "Documents" },
 ];
