@@ -24,26 +24,25 @@ export default function Pricing() {
         intro="You see the full cost of each service before you commit. Your fixed fee is confirmed in your engagement letter."
       />
       <Section>
-        <table className="w-full border-collapse text-left text-sm">
-          <thead>
-            <tr className="border-b-2 border-forest text-forest">
-              <th className="py-4 font-serif text-base">Service</th>
-              <th className="py-4 font-serif text-base">What is included</th>
-              <th className="py-4 font-serif text-base">Basis</th>
-              <th className="py-4 font-serif text-base">Fee (USD)</th>
-            </tr>
-          </thead>
-          <tbody className="text-ink/85">
-            {tiers.map((t) => (
-              <tr key={t.service} className="border-b border-forest/15 align-top">
-                <td className="py-4 pr-6 font-medium text-forest">{t.service}</td>
-                <td className="py-4 pr-6 text-muted">{t.includes}</td>
-                <td className="py-4 pr-6">{t.basis}</td>
-                <td className="py-4 font-serif text-lg text-forest">{t.fee}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <div className="hidden border-b-2 border-forest pb-4 font-serif text-base text-forest md:grid md:grid-cols-[1.1fr_1.6fr_0.8fr_0.9fr] md:gap-6">
+          <p>Service</p>
+          <p>What is included</p>
+          <p>Basis</p>
+          <p>Fee (USD)</p>
+        </div>
+        <ul className="divide-y divide-forest/15">
+          {tiers.map((t) => (
+            <li key={t.service} className="py-6 md:grid md:grid-cols-[1.1fr_1.6fr_0.8fr_0.9fr] md:items-start md:gap-6 md:py-5">
+              <p className="font-medium text-forest md:font-normal md:font-medium">{t.service}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted md:mt-0">{t.includes}</p>
+              <p className="mt-2 text-sm text-ink/80 md:mt-0">
+                <span className="text-muted md:hidden">Basis: </span>
+                {t.basis}
+              </p>
+              <p className="mt-3 font-serif text-xl text-forest md:mt-0 md:text-lg">{t.fee}</p>
+            </li>
+          ))}
+        </ul>
         <p className="mt-8 text-sm text-muted">
           Fees are quoted in US dollars. Complex matters are quoted in advance. Oath and notarial fees follow the
           applicable regulations where they apply.
