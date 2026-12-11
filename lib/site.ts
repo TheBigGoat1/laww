@@ -1,0 +1,25 @@
+// Placeholder content. Replace with verified details before launch.
+export const site = {
+  name: "Ali Shahrestani Advocates",
+  title: "Legal Practitioner",
+  tagline: "Private contracts, drafted and sealed with care.",
+  whatsapp: "+254 780 802546",
+  whatsappLink: "https://wa.me/254780802546",
+  callLink: "tel:+254780802546",
+  location: "Kenya, Europe and the Arab region",
+  affiliation: { label: "Lawyer with Lawyers4Arabs", href: "https://lawyers4arabs.com/" },
+  // Filled in only after your practising status and regulator rules are confirmed.
+  credentials: [] as string[],
+  disclaimer:
+    "Information on this website is general and is not legal advice. Engagement begins only after a written agreement.",
+};
+
+export const nav = [
+  { href: "/about", label: "About" },
+  { href: "/practice", label: "Practice Areas" },
+  { href: "/process", label: "How It Works" },
+  { href: "/pricing", label: "Pricing" },
+  { href: "/insights", label: "Insights" },
+  { href: "/start-a-matter", label: "Start a Matter" },
+  { href: "/documents", label: "Documents" },
+];
