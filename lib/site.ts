@@ -11,8 +11,8 @@ export const site = {
   secondaryCallLink: "tel:+254752004316",
   lskNumber: "P.105/4296/00",
   hours: "Office hours: Monday to Friday, 9am to 2pm. Saturday, 8am to 1pm. Sunday closed.",
-  email: "alishahrestaniadvocates@gmail.com",
-  emailLink: "mailto:alishahrestaniadvocates@gmail.com",
+  email: "alibhaishamsudiadvocates@gmail.com",
+  emailLink: "mailto:alibhaishamsudiadvocates@gmail.com",
   location: "Kenya, Europe and the Arab region",
   affiliation: { label: "Lawyer with Lawyers4Arabs", href: "https://lawyers4arabs.com/" },
   // Filled in only after your practising status and regulator rules are confirmed.
