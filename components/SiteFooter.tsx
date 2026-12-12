@@ -24,6 +24,7 @@ export default function SiteFooter() {
           <Link href="/terms" className="block hover:text-white">Terms of Engagement</Link>
         </div>
       </div>
+      <p className="border-t border-white/15 px-6 py-4 text-center text-sm text-white/80">{site.hours}</p>
       <p className="border-t border-white/15 px-6 py-5 text-center text-xs text-white/60">{site.disclaimer}</p>
     </footer>
   );

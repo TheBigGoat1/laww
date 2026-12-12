@@ -30,6 +30,7 @@ export default function Contact() {
               <a className="break-all text-forest underline underline-offset-4" href={site.emailLink}>{site.email}</a>
             </p>
             <p>Where I work: {site.location}</p>
+            <p>{site.hours}</p>
           </div>
           <div className="text-sm text-muted">
             For a new matter, use the <a className="text-forest underline underline-offset-4" href="/start-a-matter">Start a Matter</a> form so I have the details I need before we speak.
