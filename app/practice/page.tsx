@@ -6,27 +6,27 @@ export const metadata = { title: "Practice Areas" };
 const services = [
   {
     title: "Relationship Agreements",
-    text: "Written agreements for couples living together or in a committed relationship, setting out property, finances and responsibilities clearly.",
+    text: "Clear written terms for couples who live together or are in a committed relationship, covering property, finances and responsibilities.",
   },
   {
     title: "Marriage-Related Agreements",
-    text: "Pre-nuptial and marriage-related agreements, drafted with care for both parties' interests and documented under Kenyan law.",
+    text: "Pre-nuptial and marriage-related agreements, drafted with both parties' interests in view and documented under Kenyan law.",
   },
   {
     title: "Property Agreements",
-    text: "Sale, purchase, lease and transfer agreements, with the obligations, deposits and conditions set out before anything is signed.",
+    text: "Sale, purchase, lease and transfer agreements, with obligations, deposits and conditions settled before anything is signed.",
   },
   {
     title: "Contract Drafting & Review",
-    text: "Drafting new private contracts and reviewing existing ones to identify risks, unclear terms and missing protections.",
+    text: "New private contracts drafted, and existing ones reviewed for risks, unclear wording and gaps in protection.",
   },
   {
     title: "Oaths & Affidavits",
-    text: "Administering oaths and witnessing affidavits, subject to current appointment and authorisation.",
+    text: "Administering oaths and witnessing affidavits, where my current appointment and authorisation allow.",
   },
   {
     title: "Notarial Services",
-    text: "Notarial certification and attestation of documents, subject to current appointment and authorisation.",
+    text: "Notarial certification and attestation of documents, where my current appointment and authorisation allow.",
   },
 ];
 
@@ -35,8 +35,8 @@ export default function Practice() {
     <>
       <PageHeader
         kicker="Practice Areas"
-        title="Private contracts, relationships, property and formal documents"
-        intro="Each service is scoped in writing before work begins, so you know what is included and what it costs."
+        title="Agreements, relationships, property and formal documents"
+        intro="Each engagement is scoped in writing before work starts, so the cost and deliverables are clear from the outset."
       />
       <Section>
         <ul className="border-t border-line">
@@ -49,7 +49,7 @@ export default function Practice() {
           ))}
         </ul>
         <p className="mt-10 text-sm text-dim">
-          Services are provided within Kenyan law. Oath and notarial services are offered only where the practitioner
+          All services are delivered within Kenyan law. Oath and notarial work is offered only where the practitioner
           holds the relevant appointment.
         </p>
       </Section>

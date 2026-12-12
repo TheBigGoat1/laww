@@ -17,7 +17,7 @@ const credentials = [
 export default function Credentials() {
   return (
     <>
-      <PageHeader kicker="Credentials" title="Education, admission and appointments" />
+      <PageHeader kicker="Credentials" title="Qualifications, admission and appointments" />
       <Section>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
           <ul className="border-t border-line lg:col-span-7">
@@ -30,9 +30,9 @@ export default function Credentials() {
           </ul>
           <div className="border-l-2 border-green bg-surface p-8 md:p-10 lg:col-span-5 lg:self-start">
             <p className="font-serif text-2xl text-bone">Advocate of the High Court of Kenya</p>
-            <p className="mt-4 text-sm text-bone/85">Law Society of Kenya roll number: {site.lskNumber}</p>
+            <p className="mt-4 text-sm text-bone/85">LSK roll number: {site.lskNumber}</p>
             <p className="mt-6 border-t border-line pt-6 text-sm leading-relaxed text-dim">
-              You can verify my standing directly with the{" "}
+              You can confirm my standing directly with the{" "}
               <a className="text-green underline underline-offset-4 hover:text-bone" href="https://lsk.or.ke/" target="_blank" rel="noopener noreferrer">
                 Law Society of Kenya
               </a>

@@ -2,7 +2,7 @@
 export const site = {
   name: "Alibhai Shamsudin Advocates",
   title: "Legal Practitioner",
-  tagline: "Private contracts, drafted and sealed with care.",
+  tagline: "Considered agreements, drafted with precision and care.",
   whatsapp: "+254 780 802546",
   whatsappLink: "https://wa.me/254780802546",
   callLink: "tel:+254780802546",
@@ -18,7 +18,7 @@ export const site = {
   // Filled in only after your practising status and regulator rules are confirmed.
   credentials: [] as string[],
   disclaimer:
-    "Information on this website is general and is not legal advice. Engagement begins only after a written agreement.",
+    "Content on this website is general information and not legal advice. Engagement begins only after a written agreement is signed.",
 };
 
 export const nav = [

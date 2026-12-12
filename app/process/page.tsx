@@ -4,18 +4,18 @@ import Section from "@/components/Section";
 export const metadata = { title: "How It Works" };
 
 const steps = [
-  ["Introduction", "You review my background and the services offered."],
-  ["Private consultation", "You contact me directly to discuss your circumstances."],
-  ["Formal engagement", "We agree the scope, responsibilities and full fee schedule in writing."],
-  ["Case registration", "You receive a unique case reference and a secure client area."],
-  ["Delivery", "Documents, consultations, invoices and progress updates are managed openly."],
-  ["Completion", "Final documents are signed and sealed, with any follow-up agreed in advance."],
+  ["Introduction", "You review my background and the services I offer."],
+  ["Private consultation", "You contact me directly to discuss your situation."],
+  ["Written engagement", "We agree scope, responsibilities and the full fee schedule in writing."],
+  ["Matter opened", "You receive a unique case reference and access to a secure client area."],
+  ["Progress", "Documents, consultations, invoices and updates are handled openly throughout."],
+  ["Completion", "Final documents are signed and sealed, and any follow-up is agreed in advance."],
 ];
 
 export default function Process() {
   return (
     <>
-      <PageHeader kicker="How It Works" title="A clear process from first contact to completion" />
+      <PageHeader kicker="How It Works" title="From first contact to signed completion" />
       <Section>
         <ol className="grid gap-px bg-line md:grid-cols-2">
           {steps.map(([t, d], i) => (

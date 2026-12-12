@@ -22,7 +22,7 @@ export default function About() {
       <PageHeader
         kicker="About"
         title={site.name}
-        intro="Transparency, mutual respect, confidentiality and practical solutions. This is the foundation of every engagement."
+        intro="Openness, mutual respect, discretion and practical solutions underpin every engagement."
       />
       <Section>
         <div className="grid gap-10 lg:grid-cols-12">
@@ -34,11 +34,11 @@ export default function About() {
           </div>
           <div className="space-y-14 leading-relaxed text-bone/85 lg:col-span-7">
             <div>
-              <h2 className="font-serif text-3xl text-bone">Background</h2>
+              <h2 className="font-serif text-3xl text-bone">Profile</h2>
               <p className="mt-5">
-                I am Alibhai Shamsudin, a lawyer practising in Kenya, with a Kenyan law degree and a current Practising Certificate. I
+                I am Alibhai Shamsudin, a lawyer practising in Kenya, holding a Kenyan law degree and a current Practising Certificate. I
                 advise individuals on private contracts, relationship agreements, property matters, oaths and notarial
-                work, with clear explanations at every step.
+                work, explained clearly at every step.
               </p>
               <p className="mt-4">
                 Clients who speak Arabic, English or Swahili can discuss their matter in the language they are most
@@ -64,7 +64,7 @@ export default function About() {
                 </p>
               </div>
               <div>
-                <h2 className="font-serif text-3xl text-bone">Where I work</h2>
+                <h2 className="font-serif text-3xl text-bone">Practice base</h2>
                 <p className="mt-5">{site.location}</p>
               </div>
             </div>

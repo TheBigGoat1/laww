@@ -5,12 +5,12 @@ export const metadata = { title: "Pricing" };
 
 // Proposed USD fees. Confirm each figure before launch.
 const tiers = [
-  { service: "Initial consultation", includes: "Review of your situation and advice on options (45 minutes)", basis: "Per session", fee: "$160" },
-  { service: "Relationship agreement", includes: "Drafting, one revision round, final signing copy", basis: "Fixed fee", fee: "From $350" },
-  { service: "Marriage-related agreement", includes: "Drafting and explanation to both parties", basis: "Fixed fee", fee: "From $500" },
+  { service: "Initial consultation", includes: "Review of your situation and options, 45 minutes", basis: "Per session", fee: "$160" },
+  { service: "Relationship agreement", includes: "Drafting, one round of revisions and a final signing copy", basis: "Fixed fee", fee: "From $350" },
+  { service: "Marriage-related agreement", includes: "Drafting, with an explanation to both parties", basis: "Fixed fee", fee: "From $500" },
   { service: "Property agreement", includes: "Drafting or review of sale, purchase or lease terms", basis: "Fixed fee", fee: "From $600" },
-  { service: "Contract drafting", includes: "Drafting a private contract to your instructions", basis: "Fixed fee", fee: "From $250" },
-  { service: "Contract review", includes: "Written review with risks and suggested changes", basis: "Hourly", fee: "$175 per hour" },
+  { service: "Contract drafting", includes: "A private contract drafted to your instructions", basis: "Fixed fee", fee: "From $250" },
+  { service: "Contract review", includes: "Written review, flagging risks and suggesting changes", basis: "Hourly", fee: "$175 per hour" },
   { service: "Oath or affidavit", includes: "Administering the oath and witnessing the signature", basis: "Per document", fee: "$100" },
   { service: "Notarial certification", includes: "Attestation of a document", basis: "Per document", fee: "$100" },
 ];
@@ -20,13 +20,13 @@ export default function Pricing() {
     <>
       <PageHeader
         kicker="Pricing"
-        title="Transparent fees in US dollars, agreed in writing before any work begins"
-        intro="You see the full cost of each service before you commit. Your fixed fee is confirmed in your engagement letter."
+        title="Fees in US dollars, confirmed in writing before work begins"
+        intro="The full cost of each service is visible before you commit. Fixed fees are confirmed in your engagement letter."
       />
       <Section tone="mist">
         <div className="hidden border-b border-green pb-4 font-serif text-base text-bone md:grid md:grid-cols-[1.1fr_1.6fr_0.8fr_0.9fr] md:gap-6">
           <p>Service</p>
-          <p>What is included</p>
+          <p>Scope</p>
           <p>Basis</p>
           <p>Fee (USD)</p>
         </div>
@@ -44,7 +44,7 @@ export default function Pricing() {
           ))}
         </ul>
         <p className="mt-10 text-sm text-dim">
-          Fees are quoted in US dollars. Complex matters are quoted in advance. Oath and notarial fees follow the
+          Fees are quoted in US dollars, and complex matters are priced in advance. Oath and notarial fees follow the
           applicable regulations where they apply.
         </p>
       </Section>
