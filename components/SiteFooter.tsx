@@ -13,6 +13,7 @@ export default function SiteFooter() {
         <div className="space-y-3 text-sm text-dim">
           <p>WhatsApp: <a className="text-bone hover:text-oxblood" href={site.whatsappLink}>{site.whatsapp}</a></p>
           <p>Email: <a className="break-all text-bone hover:text-oxblood" href={site.emailLink}>{site.email}</a></p>
+          <p>WhatsApp: <a className="text-bone hover:text-oxblood" href={site.secondaryWhatsappLink}>{site.secondaryPhone}</a></p>
           <p>{site.location}</p>
           <a className="block text-bone hover:text-oxblood" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">{site.affiliation.label}</a>
         </div>

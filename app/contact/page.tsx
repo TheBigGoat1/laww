@@ -29,6 +29,12 @@ export default function Contact() {
               Email:{" "}
               <a className="break-all text-oxblood underline underline-offset-4 hover:text-bone" href={site.emailLink}>{site.email}</a>
             </p>
+            <p className="border-b border-line py-7 text-xl text-bone/90">
+              WhatsApp (second line):{" "}
+              <a className="break-all text-oxblood underline underline-offset-4 hover:text-bone" href={site.secondaryWhatsappLink} target="_blank" rel="noopener noreferrer">
+                {site.secondaryPhone}
+              </a>
+            </p>
             <p className="border-b border-line py-7 text-xl text-bone/90">Where I work: {site.location}</p>
             <p className="py-7 text-xl text-bone/90">{site.hours}</p>
           </div>
