@@ -1,6 +1,6 @@
 // Placeholder content. Replace with verified details before launch.
 export const site = {
-  name: "Ali Shahrestani Advocates",
+  name: "Alibhai Shamsudin Advocates",
   title: "Legal Practitioner",
   tagline: "Private contracts, drafted and sealed with care.",
   whatsapp: "+254 780 802546",

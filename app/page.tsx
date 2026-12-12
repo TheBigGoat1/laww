@@ -13,67 +13,60 @@ const areas = [
 export default function Home() {
   return (
     <>
-      <section className="border-b border-forest/15 bg-paper">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 py-14 md:py-24 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-7">
-            <p className="text-xs uppercase tracking-[0.3em] text-gold">Private · Professional · Confidential</p>
-            <h1 className="mt-5 font-serif text-4xl leading-[1.12] text-forest sm:text-5xl md:mt-6 lg:text-6xl">{site.tagline}</h1>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-muted md:mt-8 md:text-lg">
+      <section className="border-b border-line">
+        <div className="px-6 pb-12 pt-14 md:px-12 md:pt-24">
+          <p className="text-xs uppercase tracking-[0.3em] text-oxblood">Private · Professional · Confidential</p>
+          <h1 className="mt-6 max-w-5xl font-serif text-5xl leading-[1.02] text-bone sm:text-6xl lg:text-7xl">{site.tagline}</h1>
+          <div className="mt-10 grid gap-8 md:grid-cols-12 md:items-end">
+            <p className="text-base leading-relaxed text-dim md:col-span-6 md:text-lg">
               I advise individuals on private agreements and personal legal matters, with transparent fees and direct
               access to me throughout.
             </p>
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
-              <Link href="/contact" className="bg-forest px-6 py-3.5 text-center text-white hover:bg-forest-soft sm:py-3">
+            <div className="flex flex-col gap-3 sm:flex-row md:col-span-6 md:justify-end">
+              <Link href="/contact" className="bg-oxblood px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-white hover:bg-oxblood-deep">
                 Book a private consultation
               </Link>
-              <Link href="/pricing" className="border border-forest px-6 py-3.5 text-center text-forest hover:bg-forest hover:text-white sm:py-3">
+              <Link href="/pricing" className="border border-bone/40 px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-bone hover:border-oxblood hover:text-oxblood">
                 View pricing
               </Link>
             </div>
           </div>
-          <div className="relative mx-auto w-full max-w-sm sm:max-w-md lg:col-span-5">
-            <div aria-hidden="true" className="absolute inset-0 translate-x-3 translate-y-3 bg-gold-soft/50" />
-            <div className="relative aspect-[3/4] overflow-hidden bg-forest-soft">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <Suspense fallback={null}><SiteImage slot="hero" alt="Legal practitioner in gown at a professional event" className="h-full w-full object-cover object-center" /></Suspense>
-            </div>
-          </div>
+        </div>
+        <div className="relative h-[360px] overflow-hidden md:h-[560px]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <Suspense fallback={null}><SiteImage slot="hero" alt="Legal practitioner in gown at a professional event" className="h-full w-full object-cover object-top" /></Suspense>
         </div>
       </section>
 
-      <section className="border-b border-forest/15 bg-white">
-        <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-          <p className="text-xs uppercase tracking-[0.3em] text-gold">Practice areas</p>
-          <div className="mt-10 grid border-t-2 border-forest md:grid-cols-4">
-            {areas.map(([title, text], i) => (
-              <div key={title} className="border-b border-forest/15 py-8 md:border-b-0 md:border-r md:px-6 md:last:border-r-0 md:first:pl-0">
-                <span aria-hidden="true" className="font-serif text-sm text-gold">{String(i + 1).padStart(2, "0")}</span>
-                <h2 className="mt-3 font-serif text-xl text-forest">{title}</h2>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
+      <section className="border-b border-line bg-surface px-6 py-14 md:px-12 md:py-24">
+        <p className="text-xs uppercase tracking-[0.3em] text-oxblood">Practice areas</p>
+        <ul className="mt-10 border-t border-line">
+          {areas.map(([title, text], i) => (
+            <li key={title} className="grid gap-3 border-b border-line py-8 md:grid-cols-12 md:items-baseline md:gap-8 md:py-10">
+              <span aria-hidden="true" className="font-serif text-4xl text-oxblood md:col-span-1">{String(i + 1).padStart(2, "0")}</span>
+              <h2 className="font-serif text-2xl text-bone md:col-span-4">{title}</h2>
+              <p className="text-sm leading-relaxed text-dim md:col-span-7">{text}</p>
+            </li>
+          ))}
+        </ul>
       </section>
 
-      <section className="bg-mist">
-        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-5 md:gap-12 md:py-20">
-          <h2 className="font-serif text-3xl text-forest md:col-span-2">How I work</h2>
-          <ul className="grid md:col-span-3">
-            {[
-              ["Transparency", "Every charge is understood before you proceed."],
-              ["Confidentiality", "Private matters stay private."],
-              ["Accessibility", "You speak with me directly, not an assistant."],
-              ["Independence", "Advice tailored to your circumstances."],
-              ["Accountability", "Clear deliverables at every stage."],
-            ].map(([t, d]) => (
-              <li key={t} className="border-t border-forest/20 py-6 first:pt-0 last:border-b last:border-forest/20">
-                <p className="font-serif text-lg text-forest">{t}</p>
-                <p className="mt-1 text-sm text-muted">{d}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
+      <section className="px-6 py-14 md:px-12 md:py-24">
+        <h2 className="font-serif text-4xl text-bone md:text-5xl">How I work</h2>
+        <ul className="mt-12 grid gap-10 md:grid-cols-5 md:gap-6">
+          {[
+            ["Transparency", "Every charge is understood before you proceed."],
+            ["Confidentiality", "Private matters stay private."],
+            ["Accessibility", "You speak with me directly, not an assistant."],
+            ["Independence", "Advice tailored to your circumstances."],
+            ["Accountability", "Clear deliverables at every stage."],
+          ].map(([t, d]) => (
+            <li key={t} className="border-t-2 border-oxblood pt-6">
+              <p className="font-serif text-xl text-bone">{t}</p>
+              <p className="mt-3 text-sm leading-relaxed text-dim">{d}</p>
+            </li>
+          ))}
+        </ul>
       </section>
     </>
   );

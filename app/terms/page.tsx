@@ -24,11 +24,11 @@ export default function Terms() {
     <>
       <PageHeader kicker="Terms of Engagement" title="How we work together" intro="Please read these terms before contacting me. They explain what this website is, and what is and is not covered." />
       <Section>
-        <div className="border-b border-forest/15">
+        <div className="border-b border-line">
           {terms.map(([t, body]) => (
-            <div key={t} className="grid gap-3 border-t border-forest/15 py-8 md:grid-cols-12 md:gap-10 md:py-10">
-              <h2 className="font-serif text-xl text-forest md:col-span-4">{t}</h2>
-              <p className="leading-relaxed text-ink/85 md:col-span-8">{body}</p>
+            <div key={t} className="grid gap-3 border-t border-line py-8 md:grid-cols-12 md:gap-10 md:py-10">
+              <h2 className="font-serif text-xl text-oxblood md:col-span-4">{t}</h2>
+              <p className="leading-relaxed text-bone/85 md:col-span-8">{body}</p>
             </div>
           ))}
         </div>

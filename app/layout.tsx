@@ -12,10 +12,14 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className="h-full antialiased">
-      <body className="flex min-h-full flex-col">
-        <SiteHeader />
-        <main className="flex-1">{children}</main>
-        <SiteFooter />
+      <body className="min-h-full bg-ground font-sans text-bone">
+        <div className="lg:grid lg:min-h-screen lg:grid-cols-[19rem_minmax(0,1fr)]">
+          <SiteHeader />
+          <div className="flex min-w-0 flex-col">
+            <main className="flex-1">{children}</main>
+            <SiteFooter />
+          </div>
+        </div>
       </body>
     </html>
   );

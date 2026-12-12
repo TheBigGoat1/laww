@@ -14,26 +14,26 @@ export default function Contact() {
       />
       <Section>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="border-y border-forest/15 lg:col-span-7">
-            <p className="border-b border-forest/15 py-6 text-lg text-ink/85">
+          <div className="border-t border-line lg:col-span-7">
+            <p className="border-b border-line py-7 text-xl text-bone/90">
               WhatsApp:{" "}
-              <a className="break-all text-forest underline underline-offset-4" href={site.whatsappLink} target="_blank" rel="noopener noreferrer">
+              <a className="break-all text-oxblood underline underline-offset-4 hover:text-bone" href={site.whatsappLink} target="_blank" rel="noopener noreferrer">
                 {site.whatsapp}
               </a>
             </p>
-            <p className="border-b border-forest/15 py-6 text-lg text-ink/85">
+            <p className="border-b border-line py-7 text-xl text-bone/90">
               Call:{" "}
-              <a className="break-all text-forest underline underline-offset-4" href={site.callLink}>{site.whatsapp}</a>
+              <a className="break-all text-oxblood underline underline-offset-4 hover:text-bone" href={site.callLink}>{site.whatsapp}</a>
             </p>
-            <p className="border-b border-forest/15 py-6 text-lg text-ink/85">
+            <p className="border-b border-line py-7 text-xl text-bone/90">
               Email:{" "}
-              <a className="break-all text-forest underline underline-offset-4" href={site.emailLink}>{site.email}</a>
+              <a className="break-all text-oxblood underline underline-offset-4 hover:text-bone" href={site.emailLink}>{site.email}</a>
             </p>
-            <p className="border-b border-forest/15 py-6 text-lg text-ink/85">Where I work: {site.location}</p>
-            <p className="py-6 text-lg text-ink/85">{site.hours}</p>
+            <p className="border-b border-line py-7 text-xl text-bone/90">Where I work: {site.location}</p>
+            <p className="py-7 text-xl text-bone/90">{site.hours}</p>
           </div>
-          <div className="bg-white p-8 text-sm leading-relaxed text-muted md:p-10 lg:col-span-5 lg:self-start">
-            For a new matter, use the <a className="text-forest underline underline-offset-4" href="/start-a-matter">Start a Matter</a> form so I have the details I need before we speak.
+          <div className="border-l-2 border-oxblood bg-surface p-8 text-sm leading-relaxed text-dim md:p-10 lg:col-span-4 lg:col-start-9 lg:self-start">
+            For a new matter, use the <a className="text-oxblood underline underline-offset-4 hover:text-bone" href="/start-a-matter">Start a Matter</a> form so I have the details I need before we speak.
           </div>
         </div>
       </Section>

@@ -17,14 +17,12 @@ export default function Process() {
     <>
       <PageHeader kicker="How It Works" title="A clear process from first contact to completion" />
       <Section>
-        <ol className="mx-auto max-w-4xl border-b border-forest/15">
+        <ol className="grid gap-px bg-line md:grid-cols-2">
           {steps.map(([t, d], i) => (
-            <li key={t} className="grid grid-cols-[4rem_1fr] gap-5 border-t border-forest/15 py-8 md:grid-cols-[8rem_1fr] md:gap-10 md:py-10">
-              <span className="font-serif text-4xl leading-none text-gold md:text-5xl">{String(i + 1).padStart(2, "0")}</span>
-              <div>
-                <h2 className="font-serif text-xl text-forest md:text-2xl">{t}</h2>
-                <p className="mt-2 leading-relaxed text-muted">{d}</p>
-              </div>
+            <li key={t} className="bg-ground p-8 md:p-10">
+              <span className="font-serif text-6xl leading-none text-oxblood">{String(i + 1).padStart(2, "0")}</span>
+              <h2 className="mt-8 font-serif text-2xl text-bone">{t}</h2>
+              <p className="mt-3 leading-relaxed text-dim">{d}</p>
             </li>
           ))}
         </ol>

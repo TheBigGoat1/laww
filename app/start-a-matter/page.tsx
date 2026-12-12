@@ -16,27 +16,27 @@ export default function StartAMatter() {
       <Section>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-7">
-            <h2 className="font-serif text-2xl text-forest">Client intake form</h2>
-            <p className="mt-3 mb-10 text-muted">Tell me briefly what you need. I will reply on WhatsApp.</p>
+            <h2 className="font-serif text-3xl text-bone">Client intake form</h2>
+            <p className="mt-3 mb-10 text-dim">Tell me briefly what you need. I will reply on WhatsApp.</p>
             <ClientIntakeForm />
           </div>
-          <aside className="space-y-10 bg-forest p-8 text-white md:p-10 lg:col-span-5 lg:self-start">
+          <aside className="space-y-10 border border-line bg-surface p-8 md:p-10 lg:col-span-4 lg:col-start-9 lg:self-start">
             <div>
-              <h3 className="font-serif text-xl text-white">Speak with me directly</h3>
-              <p className="mt-2 text-sm text-white/80">{site.whatsapp}</p>
-              <a href={site.whatsappLink} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block bg-white px-6 py-3 text-forest hover:bg-mist">
+              <h3 className="font-serif text-xl text-bone">Speak with me directly</h3>
+              <p className="mt-2 text-sm text-dim">{site.whatsapp}</p>
+              <a href={site.whatsappLink} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block bg-oxblood px-6 py-3 text-sm uppercase tracking-[0.14em] text-white hover:bg-oxblood-deep">
                 WhatsApp me
               </a>
             </div>
-            <div className="border-t border-white/15 pt-8">
-              <h3 className="font-serif text-xl text-white">Call</h3>
-              <a href={site.callLink} className="mt-2 inline-block text-white underline underline-offset-4">
+            <div className="border-t border-line pt-8">
+              <h3 className="font-serif text-xl text-bone">Call</h3>
+              <a href={site.callLink} className="mt-2 inline-block text-oxblood underline underline-offset-4 hover:text-bone">
                 {site.whatsapp}
               </a>
             </div>
-            <div className="border-t border-white/15 pt-8">
-              <h3 className="font-serif text-xl text-white">Once engaged</h3>
-              <p className="mt-2 text-sm leading-relaxed text-white/80">
+            <div className="border-t border-line pt-8">
+              <h3 className="font-serif text-xl text-bone">Once engaged</h3>
+              <p className="mt-2 text-sm leading-relaxed text-dim">
                 Your case reference, invoices and documents will be shared through a secure client area once the
                 engagement is agreed in writing.
               </p>
