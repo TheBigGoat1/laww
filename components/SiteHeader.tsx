@@ -9,12 +9,12 @@ export default function SiteHeader() {
       <div className="flex items-center justify-between gap-4 px-5 py-4 lg:block lg:p-0">
         <Link href="/" className="min-w-0">
           <span className="block font-serif text-xl leading-none text-bone lg:text-4xl lg:leading-[1.05]">{site.name}</span>
-          <span className="mt-2 block text-[0.65rem] uppercase tracking-[0.28em] text-oxblood">{site.title}</span>
+          <span className="mt-2 block text-[0.65rem] uppercase tracking-[0.28em] text-green">{site.title}</span>
         </Link>
         <details className="group lg:hidden">
           <summary
             aria-label="Open or close menu"
-            className="flex h-11 w-11 cursor-pointer list-none items-center justify-center border border-line text-bone transition-colors duration-200 group-open:border-oxblood group-open:bg-oxblood [&::-webkit-details-marker]:hidden"
+            className="flex h-11 w-11 cursor-pointer list-none items-center justify-center border border-line text-bone transition-colors duration-200 group-open:border-green group-open:bg-green group-open:text-white [&::-webkit-details-marker]:hidden"
           >
             <svg className="h-5 w-5 group-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
               <path d="M4 7h16M4 12h16M4 17h16" />
@@ -49,7 +49,7 @@ export default function SiteHeader() {
       </nav>
       <Link
         href="/contact"
-        className="mt-8 hidden bg-oxblood px-5 py-4 text-center text-xs uppercase tracking-[0.2em] text-white transition-colors duration-200 hover:bg-oxblood-deep lg:block"
+        className="mt-8 hidden bg-green px-5 py-4 text-center text-xs uppercase tracking-[0.2em] text-white transition-colors duration-200 hover:bg-green-deep lg:block"
       >
         Book a consultation
       </Link>

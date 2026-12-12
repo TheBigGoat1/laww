@@ -24,7 +24,7 @@ export default function Pricing() {
         intro="You see the full cost of each service before you commit. Your fixed fee is confirmed in your engagement letter."
       />
       <Section tone="mist">
-        <div className="hidden border-b border-oxblood pb-4 font-serif text-base text-bone md:grid md:grid-cols-[1.1fr_1.6fr_0.8fr_0.9fr] md:gap-6">
+        <div className="hidden border-b border-green pb-4 font-serif text-base text-bone md:grid md:grid-cols-[1.1fr_1.6fr_0.8fr_0.9fr] md:gap-6">
           <p>Service</p>
           <p>What is included</p>
           <p>Basis</p>
@@ -39,7 +39,7 @@ export default function Pricing() {
                 <span className="text-dim md:hidden">Basis: </span>
                 {t.basis}
               </p>
-              <p className="mt-3 font-serif text-2xl text-oxblood md:mt-0 md:text-xl">{t.fee}</p>
+              <p className="mt-3 font-serif text-2xl text-green md:mt-0 md:text-xl">{t.fee}</p>
             </li>
           ))}
         </ul>

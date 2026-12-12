@@ -42,7 +42,7 @@ export default function Practice() {
         <ul className="border-t border-line">
           {services.map((s, i) => (
             <li key={s.title} className="grid gap-4 border-b border-line py-10 md:grid-cols-12 md:gap-8 md:py-12">
-              <span aria-hidden="true" className="font-serif text-4xl text-oxblood md:col-span-1">{String(i + 1).padStart(2, "0")}</span>
+              <span aria-hidden="true" className="font-serif text-4xl text-green md:col-span-1">{String(i + 1).padStart(2, "0")}</span>
               <h2 className="font-serif text-2xl text-bone md:col-span-5 md:text-3xl">{s.title}</h2>
               <p className="leading-relaxed text-dim md:col-span-6">{s.text}</p>
             </li>

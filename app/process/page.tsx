@@ -20,7 +20,7 @@ export default function Process() {
         <ol className="grid gap-px bg-line md:grid-cols-2">
           {steps.map(([t, d], i) => (
             <li key={t} className="bg-ground p-8 md:p-10">
-              <span className="font-serif text-6xl leading-none text-oxblood">{String(i + 1).padStart(2, "0")}</span>
+              <span className="font-serif text-6xl leading-none text-green">{String(i + 1).padStart(2, "0")}</span>
               <h2 className="mt-8 font-serif text-2xl text-bone">{t}</h2>
               <p className="mt-3 leading-relaxed text-dim">{d}</p>
             </li>

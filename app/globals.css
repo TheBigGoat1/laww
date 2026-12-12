@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ground: #0f0d0c;
-  --color-surface: #1a1715;
-  --color-line: #3b332e;
-  --color-bone: #ede5d8;
-  --color-dim: #a0968a;
-  --color-oxblood: #c0462f;
-  --color-oxblood-deep: #8f3222;
+  --color-ground: #ffffff;
+  --color-surface: #f3f6f3;
+  --color-line: #d8dfd9;
+  --color-bone: #14201a;
+  --color-dim: #56635b;
+  --color-green: #1d6b43;
+  --color-green-deep: #124d2f;
   --font-serif: "Georgia", "Times New Roman", serif;
   --font-sans: "Helvetica Neue", Arial, sans-serif;
 }

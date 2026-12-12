@@ -25,14 +25,14 @@ export default function About() {
         intro="Transparency, mutual respect, confidentiality and practical solutions. This is the foundation of every engagement."
       />
       <Section>
-        <div className="grid gap-16 lg:grid-cols-12">
+        <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="relative aspect-[3/4] overflow-hidden bg-surface lg:sticky lg:top-10">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <Suspense fallback={null}><SiteImage slot="portrait" alt={`${site.name} in gown`} className="h-full w-full object-cover object-center" /></Suspense>
             </div>
           </div>
-          <div className="space-y-14 leading-relaxed text-bone/85 lg:col-span-6 lg:col-start-7">
+          <div className="space-y-14 leading-relaxed text-bone/85 lg:col-span-7">
             <div>
               <h2 className="font-serif text-3xl text-bone">Background</h2>
               <p className="mt-5">
@@ -58,7 +58,7 @@ export default function About() {
               <div>
                 <h2 className="font-serif text-3xl text-bone">Affiliation</h2>
                 <p className="mt-5">
-                  <a className="text-oxblood underline underline-offset-4 hover:text-bone" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">
+                  <a className="text-green underline underline-offset-4 hover:text-bone" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">
                     {site.affiliation.label}
                   </a>
                 </p>

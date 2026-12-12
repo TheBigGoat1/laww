@@ -27,7 +27,7 @@ export default function Terms() {
         <div className="border-b border-line">
           {terms.map(([t, body]) => (
             <div key={t} className="grid gap-3 border-t border-line py-8 md:grid-cols-12 md:gap-10 md:py-10">
-              <h2 className="font-serif text-xl text-oxblood md:col-span-4">{t}</h2>
+              <h2 className="font-serif text-xl text-green md:col-span-4">{t}</h2>
               <p className="leading-relaxed text-bone/85 md:col-span-8">{body}</p>
             </div>
           ))}

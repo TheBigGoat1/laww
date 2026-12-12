@@ -7,21 +7,21 @@ export default function SiteFooter() {
       <div className="grid gap-12 px-6 py-14 md:grid-cols-3 md:px-12 md:py-20">
         <div>
           <p className="font-serif text-3xl leading-tight text-bone">{site.name}</p>
-          <p className="mt-2 text-xs uppercase tracking-[0.24em] text-oxblood">{site.title}</p>
+          <p className="mt-2 text-xs uppercase tracking-[0.24em] text-green">{site.title}</p>
           <p className="mt-6 text-sm text-dim">Law Society of Kenya No. {site.lskNumber}</p>
         </div>
         <div className="space-y-3 text-sm text-dim">
-          <p>WhatsApp: <a className="text-bone hover:text-oxblood" href={site.whatsappLink}>{site.whatsapp}</a></p>
-          <p>Email: <a className="break-all text-bone hover:text-oxblood" href={site.emailLink}>{site.email}</a></p>
-          <p>WhatsApp: <a className="text-bone hover:text-oxblood" href={site.secondaryWhatsappLink}>{site.secondaryPhone}</a></p>
+          <p>WhatsApp: <a className="text-bone hover:text-green" href={site.whatsappLink}>{site.whatsapp}</a></p>
+          <p>Email: <a className="break-all text-bone hover:text-green" href={site.emailLink}>{site.email}</a></p>
+          <p>WhatsApp: <a className="text-bone hover:text-green" href={site.secondaryWhatsappLink}>{site.secondaryPhone}</a></p>
           <p>{site.location}</p>
-          <a className="block text-bone hover:text-oxblood" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">{site.affiliation.label}</a>
+          <a className="block text-bone hover:text-green" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">{site.affiliation.label}</a>
         </div>
         <div className="space-y-3 text-sm text-dim">
-          <Link href="/contact" className="block text-bone hover:text-oxblood">Contact</Link>
-          <Link href="/pricing" className="block text-bone hover:text-oxblood">Pricing</Link>
-          <Link href="/start-a-matter" className="block text-bone hover:text-oxblood">Start a Matter</Link>
-          <Link href="/terms" className="block text-bone hover:text-oxblood">Terms of Engagement</Link>
+          <Link href="/contact" className="block text-bone hover:text-green">Contact</Link>
+          <Link href="/pricing" className="block text-bone hover:text-green">Pricing</Link>
+          <Link href="/start-a-matter" className="block text-bone hover:text-green">Start a Matter</Link>
+          <Link href="/terms" className="block text-bone hover:text-green">Terms of Engagement</Link>
         </div>
       </div>
       <div className="border-t border-line">
