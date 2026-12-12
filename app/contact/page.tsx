@@ -25,6 +25,10 @@ export default function Contact() {
               Call:{" "}
               <a className="text-forest underline underline-offset-4" href={site.callLink}>{site.whatsapp}</a>
             </p>
+            <p>
+              Email:{" "}
+              <a className="break-all text-forest underline underline-offset-4" href={site.emailLink}>{site.email}</a>
+            </p>
             <p>Where I work: {site.location}</p>
           </div>
           <div className="text-sm text-muted">

@@ -12,6 +12,7 @@ export default function SiteFooter() {
         <div className="text-sm text-white/80 space-y-2">
 
           <p>WhatsApp: <a className="hover:text-white" href={site.whatsappLink}>{site.whatsapp}</a></p>
+          <p>Email: <a className="break-all hover:text-white" href={site.emailLink}>{site.email}</a></p>
           <p>{site.location}</p>
           <a className="block hover:text-white" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">{site.affiliation.label}</a>
         </div>

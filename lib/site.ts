@@ -6,6 +6,8 @@ export const site = {
   whatsapp: "+254 780 802546",
   whatsappLink: "https://wa.me/254780802546",
   callLink: "tel:+254780802546",
+  email: "alishahrestaniadvocates@gmail.com",
+  emailLink: "mailto:alishahrestaniadvocates@gmail.com",
   location: "Kenya, Europe and the Arab region",
   affiliation: { label: "Lawyer with Lawyers4Arabs", href: "https://lawyers4arabs.com/" },
   // Filled in only after your practising status and regulator rules are confirmed.
