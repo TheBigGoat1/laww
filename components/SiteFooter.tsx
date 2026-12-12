@@ -8,6 +8,7 @@ export default function SiteFooter() {
         <div>
           <p className="font-serif text-xl">{site.name}</p>
           <p className="mt-1 text-sm text-white/70">{site.title}</p>
+          <p className="mt-3 text-sm text-white/80">Law Society of Kenya No. {site.lskNumber}</p>
         </div>
         <div className="text-sm text-white/80 space-y-2">
 

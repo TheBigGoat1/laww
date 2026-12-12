@@ -6,6 +6,7 @@ export const site = {
   whatsapp: "+254 780 802546",
   whatsappLink: "https://wa.me/254780802546",
   callLink: "tel:+254780802546",
+  lskNumber: "P.105/4296/16",
   email: "alishahrestaniadvocates@gmail.com",
   emailLink: "mailto:alishahrestaniadvocates@gmail.com",
   location: "Kenya, Europe and the Arab region",
