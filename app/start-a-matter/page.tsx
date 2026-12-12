@@ -14,29 +14,29 @@ export default function StartAMatter() {
         intro="Fill in the form below and continue on WhatsApp, or call me directly. Your case file and documents are handled once the engagement is agreed."
       />
       <Section>
-        <div className="grid gap-16 lg:grid-cols-3">
-          <div className="lg:col-span-2">
+        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-7">
             <h2 className="font-serif text-2xl text-forest">Client intake form</h2>
             <p className="mt-3 mb-10 text-muted">Tell me briefly what you need. I will reply on WhatsApp.</p>
             <ClientIntakeForm />
           </div>
-          <aside className="space-y-8 border-l-2 border-forest pl-8">
+          <aside className="space-y-10 bg-forest p-8 text-white md:p-10 lg:col-span-5 lg:self-start">
             <div>
-              <h3 className="font-serif text-xl text-forest">Speak with me directly</h3>
-              <p className="mt-2 text-sm text-muted">{site.whatsapp}</p>
-              <a href={site.whatsappLink} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block bg-forest px-6 py-3 text-white hover:bg-forest-soft">
+              <h3 className="font-serif text-xl text-white">Speak with me directly</h3>
+              <p className="mt-2 text-sm text-white/80">{site.whatsapp}</p>
+              <a href={site.whatsappLink} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block bg-white px-6 py-3 text-forest hover:bg-mist">
                 WhatsApp me
               </a>
             </div>
-            <div>
-              <h3 className="font-serif text-xl text-forest">Call</h3>
-              <a href={site.callLink} className="mt-2 inline-block text-forest underline underline-offset-4">
+            <div className="border-t border-white/15 pt-8">
+              <h3 className="font-serif text-xl text-white">Call</h3>
+              <a href={site.callLink} className="mt-2 inline-block text-white underline underline-offset-4">
                 {site.whatsapp}
               </a>
             </div>
-            <div>
-              <h3 className="font-serif text-xl text-forest">Once engaged</h3>
-              <p className="mt-2 text-sm text-muted">
+            <div className="border-t border-white/15 pt-8">
+              <h3 className="font-serif text-xl text-white">Once engaged</h3>
+              <p className="mt-2 text-sm leading-relaxed text-white/80">
                 Your case reference, invoices and documents will be shared through a secure client area once the
                 engagement is agreed in writing.
               </p>

@@ -13,26 +13,26 @@ export default function Contact() {
         intro="Consultations are private and confidential. Please do not send sensitive documents in your first message."
       />
       <Section>
-        <div className="grid gap-16 md:grid-cols-2">
-          <div className="space-y-6 text-lg text-ink/85">
-            <p>
+        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="border-y border-forest/15 lg:col-span-7">
+            <p className="border-b border-forest/15 py-6 text-lg text-ink/85">
               WhatsApp:{" "}
-              <a className="text-forest underline underline-offset-4" href={site.whatsappLink} target="_blank" rel="noopener noreferrer">
+              <a className="break-all text-forest underline underline-offset-4" href={site.whatsappLink} target="_blank" rel="noopener noreferrer">
                 {site.whatsapp}
               </a>
             </p>
-            <p>
+            <p className="border-b border-forest/15 py-6 text-lg text-ink/85">
               Call:{" "}
-              <a className="text-forest underline underline-offset-4" href={site.callLink}>{site.whatsapp}</a>
+              <a className="break-all text-forest underline underline-offset-4" href={site.callLink}>{site.whatsapp}</a>
             </p>
-            <p>
+            <p className="border-b border-forest/15 py-6 text-lg text-ink/85">
               Email:{" "}
               <a className="break-all text-forest underline underline-offset-4" href={site.emailLink}>{site.email}</a>
             </p>
-            <p>Where I work: {site.location}</p>
-            <p>{site.hours}</p>
+            <p className="border-b border-forest/15 py-6 text-lg text-ink/85">Where I work: {site.location}</p>
+            <p className="py-6 text-lg text-ink/85">{site.hours}</p>
           </div>
-          <div className="text-sm text-muted">
+          <div className="bg-white p-8 text-sm leading-relaxed text-muted md:p-10 lg:col-span-5 lg:self-start">
             For a new matter, use the <a className="text-forest underline underline-offset-4" href="/start-a-matter">Start a Matter</a> form so I have the details I need before we speak.
           </div>
         </div>

@@ -1,10 +1,13 @@
 export default function PageHeader({ kicker, title, intro }: { kicker: string; title: string; intro?: string }) {
   return (
-    <section className="bg-forest text-white">
-      <div className="mx-auto max-w-7xl px-6 py-14 md:py-20">
-        <p className="text-xs uppercase tracking-[0.3em] text-white/70">{kicker}</p>
-        <h1 className="mt-4 max-w-3xl font-serif text-3xl leading-tight sm:text-4xl md:text-5xl">{title}</h1>
-        {intro && <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/85 md:mt-6 md:text-lg">{intro}</p>}
+    <section className="border-b border-forest/15 bg-paper">
+      <div className="mx-auto max-w-7xl px-6 pb-14 pt-12 md:pb-20 md:pt-20">
+        <div className="flex items-center gap-4">
+          <span aria-hidden="true" className="h-px w-10 bg-gold" />
+          <p className="text-xs uppercase tracking-[0.3em] text-gold">{kicker}</p>
+        </div>
+        <h1 className="mt-6 max-w-4xl font-serif text-3xl leading-[1.12] text-forest sm:text-4xl md:text-6xl">{title}</h1>
+        {intro && <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted md:mt-8 md:text-lg">{intro}</p>}
       </div>
     </section>
   );

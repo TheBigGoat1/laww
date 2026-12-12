@@ -39,15 +39,16 @@ export default function Practice() {
         intro="Each service is scoped in writing before work begins, so you know what is included and what it costs."
       />
       <Section>
-        <div className="grid gap-px bg-forest/10 md:grid-cols-2">
-          {services.map((s) => (
-            <div key={s.title} className="bg-white p-10">
-              <h2 className="font-serif text-2xl text-forest">{s.title}</h2>
+        <ul className="grid gap-x-16 md:grid-cols-2">
+          {services.map((s, i) => (
+            <li key={s.title} className="border-t border-forest/15 py-10 md:py-12">
+              <span aria-hidden="true" className="font-serif text-sm text-gold">{String(i + 1).padStart(2, "0")}</span>
+              <h2 className="mt-3 font-serif text-2xl text-forest">{s.title}</h2>
               <p className="mt-4 leading-relaxed text-muted">{s.text}</p>
-            </div>
+            </li>
           ))}
-        </div>
-        <p className="mt-10 text-sm text-muted">
+        </ul>
+        <p className="mt-6 border-t border-forest/15 pt-8 text-sm text-muted">
           Services are provided within Kenyan law. Oath and notarial services are offered only where the practitioner
           holds the relevant appointment.
         </p>

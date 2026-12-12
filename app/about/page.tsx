@@ -25,15 +25,20 @@ export default function About() {
         intro="Transparency, mutual respect, confidentiality and practical solutions. This is the foundation of every engagement."
       />
       <Section>
-        <div className="grid gap-16 md:grid-cols-2">
-          <div className="relative aspect-[3/4] overflow-hidden bg-mist">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <Suspense fallback={null}><SiteImage slot="portrait" alt={`${site.name} in gown`} className="h-full w-full object-cover object-center" /></Suspense>
+        <div className="grid gap-14 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <div className="relative mx-auto w-full max-w-sm lg:sticky lg:top-32 lg:max-w-none">
+              <div aria-hidden="true" className="absolute inset-0 translate-x-3 translate-y-3 bg-gold-soft/50" />
+              <div className="relative aspect-[3/4] overflow-hidden bg-mist">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <Suspense fallback={null}><SiteImage slot="portrait" alt={`${site.name} in gown`} className="h-full w-full object-cover object-center" /></Suspense>
+              </div>
+            </div>
           </div>
-          <div className="space-y-8 leading-relaxed text-ink/85">
+          <div className="space-y-12 leading-relaxed text-ink/85 lg:col-span-7">
             <div>
-              <h2 className="font-serif text-2xl text-forest">Background</h2>
-              <p className="mt-3">
+              <h2 className="border-b border-forest/15 pb-3 font-serif text-2xl text-forest">Background</h2>
+              <p className="mt-5">
                 I am Alibhai Shamsudin, a lawyer practising in Kenya, with a Kenyan law degree and a current Practising Certificate. I
                 advise individuals on private contracts, relationship agreements, property matters, oaths and notarial
                 work, with clear explanations at every step.
@@ -45,24 +50,26 @@ export default function About() {
               </p>
             </div>
             <div>
-              <h2 className="font-serif text-2xl text-forest">Qualifications and appointments</h2>
-              <ul className="mt-3 space-y-2">
+              <h2 className="border-b border-forest/15 pb-3 font-serif text-2xl text-forest">Qualifications and appointments</h2>
+              <ul className="mt-5 divide-y divide-forest/10">
                 {credentials.map((c) => (
-                  <li key={c}>{c}</li>
+                  <li key={c} className="py-3">{c}</li>
                 ))}
               </ul>
             </div>
-            <div>
-              <h2 className="font-serif text-2xl text-forest">Affiliation</h2>
-              <p className="mt-3">
-                <a className="text-forest underline underline-offset-4" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">
-                  {site.affiliation.label}
-                </a>
-              </p>
-            </div>
-            <div>
-              <h2 className="font-serif text-2xl text-forest">Where I work</h2>
-              <p className="mt-3">{site.location}</p>
+            <div className="grid gap-12 sm:grid-cols-2">
+              <div>
+                <h2 className="border-b border-forest/15 pb-3 font-serif text-2xl text-forest">Affiliation</h2>
+                <p className="mt-5">
+                  <a className="text-forest underline underline-offset-4" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">
+                    {site.affiliation.label}
+                  </a>
+                </p>
+              </div>
+              <div>
+                <h2 className="border-b border-forest/15 pb-3 font-serif text-2xl text-forest">Where I work</h2>
+                <p className="mt-5">{site.location}</p>
+              </div>
             </div>
           </div>
         </div>

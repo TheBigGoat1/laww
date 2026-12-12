@@ -19,21 +19,26 @@ export default function Credentials() {
     <>
       <PageHeader kicker="Credentials" title="Education, admission and appointments" />
       <Section>
-        <ul className="divide-y divide-forest/15">
-          {credentials.map((c) => (
-            <li key={c} className="py-5 text-ink/85">{c}</li>
-          ))}
-        </ul>
-        <div className="mt-12 border-l-2 border-forest bg-mist p-6 md:p-8">
-          <p className="font-serif text-xl text-forest">Advocate of the High Court of Kenya</p>
-          <p className="mt-2 text-sm text-ink/85">Law Society of Kenya roll number: {site.lskNumber}</p>
-          <p className="mt-4 text-sm leading-relaxed text-muted">
-            You can verify my standing directly with the{" "}
-            <a className="text-forest underline underline-offset-4" href="https://lsk.or.ke/" target="_blank" rel="noopener noreferrer">
-              Law Society of Kenya
-            </a>
-            . Please check before engaging me, as the Society's register is the authoritative record.
-          </p>
+        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <ul className="border-t-2 border-forest lg:col-span-7">
+            {credentials.map((c, i) => (
+              <li key={c} className="grid grid-cols-[2.5rem_1fr] gap-4 border-b border-forest/15 py-5 text-ink/85">
+                <span aria-hidden="true" className="font-serif text-sm text-gold">{String(i + 1).padStart(2, "0")}</span>
+                <span>{c}</span>
+              </li>
+            ))}
+          </ul>
+          <div className="bg-forest p-8 text-white md:p-10 lg:col-span-5 lg:self-start">
+            <p className="font-serif text-xl text-white">Advocate of the High Court of Kenya</p>
+            <p className="mt-3 text-sm text-white/85">Law Society of Kenya roll number: {site.lskNumber}</p>
+            <p className="mt-6 border-t border-white/15 pt-6 text-sm leading-relaxed text-white/75">
+              You can verify my standing directly with the{" "}
+              <a className="text-white underline underline-offset-4" href="https://lsk.or.ke/" target="_blank" rel="noopener noreferrer">
+                Law Society of Kenya
+              </a>
+              . Please check before engaging me, as the Society's register is the authoritative record.
+            </p>
+          </div>
         </div>
       </Section>
     </>

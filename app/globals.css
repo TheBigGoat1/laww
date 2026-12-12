@@ -4,12 +4,15 @@
   --color-forest: #123524;
   --color-forest-soft: #1d4a33;
   --color-mist: #eef4f0;
+  --color-paper: #f7f4ee;
+  --color-gold: #7a5c2a;
+  --color-gold-soft: #c9ad7a;
   --color-ink: #1b2620;
   --color-muted: #55645b;
   --font-serif: "Georgia", "Times New Roman", serif;
 }
 
 body {
-  background: #ffffff;
+  background: var(--color-paper);
   color: var(--color-ink);
 }
