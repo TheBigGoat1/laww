@@ -6,7 +6,7 @@ export const site = {
   whatsapp: "+254 780 802546",
   whatsappLink: "https://wa.me/254780802546",
   callLink: "tel:+254780802546",
-  lskNumber: "P.105/4296/16",
+  lskNumber: "P.105/4296/00",
   hours: "Office hours: Monday to Friday, 9am to 2pm. Saturday, 8am to 1pm. Sunday closed.",
   email: "alishahrestaniadvocates@gmail.com",
   emailLink: "mailto:alishahrestaniadvocates@gmail.com",

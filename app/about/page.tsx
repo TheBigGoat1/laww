@@ -7,9 +7,9 @@ import { site } from "@/lib/site";
 export const metadata = { title: "About" };
 
 const credentials = [
-  "Bachelor of Laws (LL.B.), School of Law, Kenya, 2016",
+  "Bachelor of Laws (LL.B.), School of Law, Kenya, 2000",
   "Master of Laws (LL.M.), online, USC Gould School of Law, United States",
-  "Admitted to practise in Kenya by the Law Society of Kenya, 2016",
+  "Admitted to practise in Kenya by the Law Society of Kenya, 2000",
   "Practising Certificate, Law Society of Kenya: current",
   "Commissioner for Oaths, Kenya",
   "Notary Public",
@@ -34,7 +34,7 @@ export default function About() {
             <div>
               <h2 className="font-serif text-2xl text-forest">Background</h2>
               <p className="mt-3">
-                I am a lawyer practising in Kenya, with a Kenyan law degree and a current Practising Certificate. I
+                I am Ali Shamsudin, a lawyer practising in Kenya, with a Kenyan law degree and a current Practising Certificate. I
                 advise individuals on private contracts, relationship agreements, property matters, oaths and notarial
                 work, with clear explanations at every step.
               </p>
