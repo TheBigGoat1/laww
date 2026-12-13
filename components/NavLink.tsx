@@ -10,7 +10,7 @@ export default function NavLink({ href, label, className = "" }: { href: string;
     <Link
       href={href}
       aria-current={active ? "page" : undefined}
-      className={`transition-colors duration-200 hover:text-copper ${active ? "text-copper" : "text-bone/80"} ${className}`}
+      className={`transition-colors duration-200 hover:text-navy ${active ? "text-navy" : "text-bone/80"} ${className}`}
     >
       {label}
     </Link>

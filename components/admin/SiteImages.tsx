@@ -15,7 +15,7 @@ export default async function SiteImages() {
             <form method="post" action="/api/admin/site-image" encType="multipart/form-data" className="mt-4 space-y-3">
               <input type="hidden" name="slot" value={slot} />
               <input required type="file" name="file" accept="image/jpeg,image/png" className={field} />
-              <button type="submit" className="bg-copper px-5 py-2 text-sm text-white hover:bg-copper-deep">Replace image</button>
+              <button type="submit" className="bg-navy px-5 py-2 text-sm text-white hover:bg-navy-deep">Replace image</button>
             </form>
           </div>
         ))}

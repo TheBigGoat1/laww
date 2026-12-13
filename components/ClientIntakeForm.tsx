@@ -38,7 +38,7 @@ export default function ClientIntakeForm() {
     window.open(site.whatsappLink, "_blank", "noopener,noreferrer");
   }
 
-  const field = "mt-2 w-full border border-line bg-surface px-4 py-3 text-base text-bone transition-colors duration-200 hover:border-dim focus:border-copper focus:outline-none";
+  const field = "mt-2 w-full border border-line bg-surface px-4 py-3 text-base text-bone transition-colors duration-200 hover:border-dim focus:border-navy focus:outline-none";
 
   return (
     <form onSubmit={handleSubmit} className="grid min-w-0 gap-6 md:grid-cols-2 [&>*]:min-w-0">
@@ -68,7 +68,7 @@ export default function ClientIntakeForm() {
         <textarea required name="details" rows={5} className={field} placeholder="Summarise your situation here. Please do not attach documents." />
       </label>
       <div className="md:col-span-2 flex flex-col gap-4">
-        <button type="submit" className="w-full bg-copper px-8 py-3.5 text-sm uppercase tracking-[0.14em] text-white hover:bg-copper-deep sm:w-fit">
+        <button type="submit" className="w-full bg-navy px-8 py-3.5 text-sm uppercase tracking-[0.14em] text-white hover:bg-navy-deep sm:w-fit">
           Continue to WhatsApp
         </button>
         {status === "copied" && (
