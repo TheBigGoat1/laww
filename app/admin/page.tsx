@@ -29,7 +29,7 @@ async function AdminInner({ searchParams }: { searchParams: SP }) {
   if (!token) {
     return (
       <main className="mx-auto max-w-xl px-6 py-20">
-        <h1 className="font-serif text-3xl text-bone">Admin unavailable</h1>
+        <h1 className="font-display text-3xl text-bone">Admin unavailable</h1>
         <p className="mt-4 text-dim">Set the ADMIN_PASSWORD environment variable to enable the admin area.</p>
       </main>
     );
@@ -38,13 +38,13 @@ async function AdminInner({ searchParams }: { searchParams: SP }) {
   if (!signedIn) {
     return (
       <main className="mx-auto max-w-md px-6 py-20">
-        <h1 className="font-serif text-3xl text-bone">Admin sign in</h1>
+        <h1 className="font-display text-3xl text-bone">Admin sign in</h1>
         <form method="post" action="/api/admin/login" className="mt-8 space-y-4">
           <label className="block text-sm text-bone">
             Password
             <input required type="password" name="password" className={field} autoComplete="current-password" />
           </label>
-          <button type="submit" className="bg-green px-6 py-3 text-white hover:bg-green-deep">Sign in</button>
+          <button type="submit" className="bg-navy px-6 py-3 text-white hover:bg-navy-deep">Sign in</button>
           {sp.error && <p className="text-sm text-red-700">Incorrect password.</p>}
         </form>
       </main>
@@ -57,14 +57,14 @@ async function AdminInner({ searchParams }: { searchParams: SP }) {
   return (
     <main className="mx-auto max-w-5xl space-y-12 px-6 py-16">
       <div className="flex items-center justify-between">
-        <h1 className="font-serif text-3xl text-bone">Documents admin</h1>
+        <h1 className="font-display text-3xl text-bone">Documents admin</h1>
         <form method="post" action="/api/admin/logout"><button className="text-sm text-bone underline">Sign out</button></form>
       </div>
       {notice && <p className="text-sm text-bone">{notice}</p>}
       <SiteImages />
 
       <section>
-        <h2 className="font-serif text-xl text-bone">Upload a document</h2>
+        <h2 className="font-display text-xl text-bone">Upload a document</h2>
         <form method="post" action="/api/admin/upload" encType="multipart/form-data" className="mt-6 grid gap-6 md:grid-cols-2">
           <label className="block text-sm text-bone">
             Title
@@ -79,13 +79,13 @@ async function AdminInner({ searchParams }: { searchParams: SP }) {
             <textarea name="caption" rows={3} maxLength={400} className={field} />
           </label>
           <div className="md:col-span-2">
-            <button type="submit" className="bg-green px-6 py-3 text-white hover:bg-green-deep">Upload</button>
+            <button type="submit" className="bg-navy px-6 py-3 text-white hover:bg-navy-deep">Upload</button>
           </div>
         </form>
       </section>
 
       <section>
-        <h2 className="font-serif text-xl text-bone">Published ({items.length})</h2>
+        <h2 className="font-display text-xl text-bone">Published ({items.length})</h2>
         {items.length === 0 && <p className="mt-4 text-sm text-dim">Nothing published yet.</p>}
         <div className="mt-6 space-y-8">
           {items.map((d) => (
@@ -102,7 +102,7 @@ async function AdminInner({ searchParams }: { searchParams: SP }) {
                     Caption
                     <textarea name="caption" rows={2} maxLength={400} defaultValue={d.caption} className={field} />
                   </label>
-                  <button type="submit" className="bg-green px-5 py-2 text-sm text-white hover:bg-green-deep">Save changes</button>
+                  <button type="submit" className="bg-navy px-5 py-2 text-sm text-white hover:bg-navy-deep">Save changes</button>
                 </form>
                 <form method="post" action={`/api/admin/documents/${d.id}/delete`}>
                   <DeleteButton title={d.title} />

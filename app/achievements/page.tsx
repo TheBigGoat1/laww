@@ -17,18 +17,18 @@ const credentials = [
 export default function Credentials() {
   return (
     <>
-      <PageHeader kicker="Credentials" title="Education, admission and appointments" />
+      <PageHeader kicker="Credentials" title="Qualifications, admission and appointments" />
       <Section>
-        <ul className="mb-14 grid gap-px bg-forest/10 sm:grid-cols-2 lg:grid-cols-4 md:mb-20">
+        <ul className="mb-14 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4 md:mb-20">
           {[
             ["2000", "Bachelor of Laws (LL.B.), School of Law, Kenya"],
             ["LL.M.", "Master of Laws, online, USC Gould School of Law, United States"],
             ["2026", "Practising Certificate, Law Society of Kenya, active"],
             ["Notary", "Notary Public and Commissioner for Oaths, Kenya"],
           ].map(([big, label]) => (
-            <li key={big} className="bg-white p-8">
-              <p className="font-serif text-3xl text-forest md:text-4xl">{big}</p>
-              <p className="mt-4 text-sm leading-relaxed text-muted">{label}</p>
+            <li key={big} className="bg-ground p-8">
+              <p className="font-display text-3xl text-navy md:text-4xl">{big}</p>
+              <p className="mt-4 text-sm leading-relaxed text-dim">{label}</p>
             </li>
           ))}
         </ul>
@@ -36,17 +36,17 @@ export default function Credentials() {
           <ul className="border-t border-line lg:col-span-7">
             {credentials.map((c, i) => (
               <li key={c} className="grid grid-cols-[2.5rem_1fr] gap-4 border-b border-line py-6 text-bone/85">
-                <span aria-hidden="true" className="font-serif text-lg text-green">{String(i + 1).padStart(2, "0")}</span>
+                <span aria-hidden="true" className="font-display text-lg text-navy">{String(i + 1).padStart(2, "0")}</span>
                 <span>{c}</span>
               </li>
             ))}
           </ul>
-          <div className="border-l-2 border-green bg-surface p-8 md:p-10 lg:col-span-5 lg:self-start">
-            <p className="font-serif text-2xl text-bone">Advocate of the High Court of Kenya</p>
-            <p className="mt-4 text-sm text-bone/85">Law Society of Kenya roll number: {site.lskNumber}</p>
+          <div className="border-l-2 border-navy bg-surface p-8 md:p-10 lg:col-span-5 lg:self-start">
+            <p className="font-display text-2xl text-bone">Advocate of the High Court of Kenya</p>
+            <p className="mt-4 text-sm text-bone/85">LSK roll number: {site.lskNumber}</p>
             <p className="mt-6 border-t border-line pt-6 text-sm leading-relaxed text-dim">
-              You can verify my standing directly with the{" "}
-              <a className="text-green underline underline-offset-4 hover:text-bone" href="https://lsk.or.ke/" target="_blank" rel="noopener noreferrer">
+              You can confirm my standing directly with the{" "}
+              <a className="text-navy underline underline-offset-4 hover:text-bone" href="https://lsk.or.ke/" target="_blank" rel="noopener noreferrer">
                 Law Society of Kenya
               </a>
               . Please check before engaging me, as the Society's register is the authoritative record.
