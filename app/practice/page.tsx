@@ -1,32 +1,32 @@
 import PageHeader from "@/components/PageHeader";
 import Section from "@/components/Section";
 
-export const metadata = { title: "Practice Areas" };
+export const metadata = { title: "Services" };
 
 const services = [
   {
-    title: "Relationship Agreements",
-    text: "Clear written terms for couples who live together or are in a committed relationship, covering property, finances and responsibilities.",
+    title: "Couples and cohabitation",
+    text: "Written terms for couples who share a home or a committed relationship, covering property, money and duties.",
   },
   {
-    title: "Marriage-Related Agreements",
-    text: "Pre-nuptial and marriage-related agreements, drafted with both parties' interests in view and documented under Kenyan law.",
+    title: "Pre-nuptial matters",
+    text: "Pre-nuptial and marriage agreements, prepared with both parties' interests considered and recorded under Kenyan law.",
   },
   {
     title: "Property Agreements",
-    text: "Sale, purchase, lease and transfer agreements, with obligations, deposits and conditions settled before anything is signed.",
+    text: "Sale, purchase, lease and transfer documents, with duties, deposits and conditions agreed before signing.",
   },
   {
-    title: "Contract Drafting & Review",
-    text: "New private contracts drafted, and existing ones reviewed for risks, unclear wording and gaps in protection.",
+    title: "Drafting and review",
+    text: "Bespoke private contracts, and reviews that flag risk, vague wording and missing safeguards.",
   },
   {
     title: "Oaths & Affidavits",
-    text: "Administering oaths and witnessing affidavits, where my current appointment and authorisation allow.",
+    text: "Oaths and affidavits, witnessed within the scope of my current appointment.",
   },
   {
     title: "Notarial Services",
-    text: "Notarial certification and attestation of documents, where my current appointment and authorisation allow.",
+    text: "Notarial certificates and attestations, within the scope of my current appointment.",
   },
 ];
 
@@ -34,8 +34,8 @@ export default function Practice() {
   return (
     <>
       <PageHeader
-        kicker="Practice Areas"
-        title="Agreements, relationships, property and formal documents"
+        kicker="Services"
+        title="Relationships, property and formal paperwork"
         intro="Each engagement is scoped in writing before work starts, so the cost and deliverables are clear from the outset."
       />
       <Section>

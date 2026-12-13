@@ -4,12 +4,12 @@ import { useState } from "react";
 import { site } from "@/lib/site";
 
 const matters = [
-  "Relationship agreement",
-  "Marriage-related agreement",
+  "Couples' agreement",
+  "Pre-nuptial agreement",
   "Property agreement",
-  "Contract drafting or review",
+  "Drafting or review of a contract",
   "Oath or affidavit",
-  "Notarial certification",
+  "Notarial certificate",
   "Other",
 ];
 
@@ -20,7 +20,7 @@ export default function ClientIntakeForm() {
     e.preventDefault();
     const form = new FormData(e.currentTarget);
     const message = [
-      "New enquiry from the website",
+      "New website enquiry",
       `Name: ${form.get("name")}`,
       `Phone: ${form.get("phone")}`,
       `Email: ${form.get("email")}`,
@@ -72,7 +72,7 @@ export default function ClientIntakeForm() {
           Continue to WhatsApp
         </button>
         {status === "copied" && (
-          <p className="text-sm text-bone">Copied. Paste your details into the WhatsApp chat and send.</p>
+          <p className="text-sm text-bone">Details copied. Paste them into WhatsApp and hit send.</p>
         )}
         {status === "failed" && (
           <p className="text-sm text-bone">

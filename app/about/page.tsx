@@ -9,7 +9,7 @@ export const metadata = { title: "About" };
 const credentials = [
   "Bachelor of Laws (LL.B.), School of Law, Kenya, 2000",
   "Master of Laws (LL.M.), online, USC Gould School of Law, United States",
-  "Admitted to practise in Kenya by the Law Society of Kenya",
+  "Enrolled to practise in Kenya through the Law Society of Kenya",
   "Practising Certificate, Law Society of Kenya: 2026, active",
   "Commissioner for Oaths, Kenya",
   "Notary Public",
@@ -22,7 +22,7 @@ export default function About() {
       <PageHeader
         kicker="About"
         title={site.name}
-        intro="Openness, mutual respect, discretion and practical solutions underpin every engagement."
+        intro="Candour, courtesy, privacy and workable answers guide every matter."
       />
       <Section>
         <div className="mb-14 overflow-hidden md:mb-20">
@@ -40,18 +40,17 @@ export default function About() {
             <div>
               <h2 className="font-display text-3xl text-bone">Profile</h2>
               <p className="mt-5">
-                I am Alibhai Shamsudin, a lawyer practising in Kenya, holding a Kenyan law degree and a current Practising Certificate. I
-                advise individuals on private contracts, relationship agreements, property matters, oaths and notarial
-                work, explained clearly at every step.
+                My name is Alibhai Shamsudin. I practise law in Kenya on a current Practising Certificate, and I work with
+                individuals on private contracts, couples' arrangements, property paperwork, oaths and notarial
+                certificates, always explaining each step in plain terms.
               </p>
               <p className="mt-4">
-                Clients who speak Arabic, English or Swahili can discuss their matter in the language they are most
-                comfortable with. I am also a lawyer with Lawyers4Arabs, which connects Arabic-speaking lawyers with
-                clients across the region.
+                You may raise your matter in Arabic, English or Swahili, whichever you find easiest. I am also a
+                lawyer with Lawyers4Arabs, a network linking Arabic-speaking lawyers with clients across the region.
               </p>
             </div>
             <div>
-              <h2 className="font-display text-3xl text-bone">Qualifications and appointments</h2>
+              <h2 className="font-display text-3xl text-bone">Training and appointments</h2>
               <ul className="mt-5 divide-y divide-line border-y border-line">
                 {credentials.map((c) => (
                   <li key={c} className="py-4 text-sm">{c}</li>

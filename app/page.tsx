@@ -4,10 +4,10 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 
 const areas = [
-  ["Private Agreements", "Drafting and review of agreements between individuals, with each obligation set out plainly."],
-  ["Relationship Agreements", "Practical, well-executed documents for personal arrangements."],
-  ["Confidentiality", "Non-disclosure terms that safeguard what matters most to you."],
-  ["Contract Negotiation", "Preparing your position and negotiating terms before you commit to anything."],
+  ["Private Agreements", "Written agreements between individuals, with every obligation spelled out in plain language."],
+  ["Couples and cohabitation", "Documents for personal arrangements that are practical and clear."],
+  ["Confidentiality", "Confidentiality terms that keep what matters to you protected."],
+  ["Negotiation support", "Getting your position right and shaping terms before you sign."],
 ];
 
 export default function Home() {
@@ -55,8 +55,8 @@ export default function Home() {
         <h2 className="font-display text-4xl text-bone md:text-5xl">My principles</h2>
         <ul className="mt-12 grid gap-10 md:grid-cols-5 md:gap-6">
           {[
-            ["Clear fees", "Every charge is explained before you proceed."],
-            ["Discretion", "Your matters remain private."],
+            ["Clear fees", "No surprises: every charge is set out before work starts."],
+            ["Discretion", "Your affairs stay between us."],
             ["Direct access", "You deal with me personally, not an intermediary."],
             ["Tailored advice", "Recommendations fitted to your circumstances."],
             ["Defined deliverables", "Each stage ends with a clear outcome you can review."],

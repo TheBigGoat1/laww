@@ -7,7 +7,7 @@ export const metadata = { title: "Credentials" };
 const credentials = [
   "Bachelor of Laws (LL.B.), School of Law, Kenya, 2000",
   "Master of Laws (LL.M.), online, USC Gould School of Law, United States",
-  "Admitted to practise in Kenya by the Law Society of Kenya",
+  "Enrolled to practise in Kenya through the Law Society of Kenya",
   "Practising Certificate, Law Society of Kenya: 2026, active",
   "Commissioner for Oaths, Kenya",
   "Notary Public",
@@ -17,7 +17,7 @@ const credentials = [
 export default function Credentials() {
   return (
     <>
-      <PageHeader kicker="Credentials" title="Qualifications, admission and appointments" />
+      <PageHeader kicker="Credentials" title="Training, admission and standing" />
       <Section>
         <ul className="mb-14 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4 md:mb-20">
           {[

@@ -15,13 +15,13 @@ export const site = {
   // Filled in only after your practising status and regulator rules are confirmed.
   credentials: [] as string[],
   disclaimer:
-    "Content on this website is general information and not legal advice. Engagement begins only after a written agreement is signed.",
+    "This site offers general information rather than legal advice. Work starts only once a written agreement is signed.",
 };
 
 export const nav = [
   { href: "/about", label: "About" },
-  { href: "/practice", label: "Practice Areas" },
-  { href: "/process", label: "How It Works" },
+  { href: "/practice", label: "Services" },
+  { href: "/process", label: "Our process" },
   { href: "/pricing", label: "Pricing" },
   { href: "/start-a-matter", label: "Start a Matter" },
 ];

@@ -10,7 +10,7 @@ export default function Contact() {
       <PageHeader
         kicker="Contact"
         title="Get in touch"
-        intro="Consultations are private and confidential. Please leave sensitive documents out of your first message."
+        intro="Every consultation is private. Keep sensitive documents out of your first message."
       />
       <Section>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
@@ -33,7 +33,7 @@ export default function Contact() {
             <p className="py-7 text-xl text-bone/90">{site.hours}</p>
           </div>
           <div className="border-l-2 border-navy bg-surface p-8 text-sm leading-relaxed text-dim md:p-10 lg:col-span-5 lg:self-start">
-            To open a new matter, use the <a className="text-navy underline underline-offset-4 hover:text-bone" href="/start-a-matter">Start a Matter</a> form so I have the details I need before we speak.
+            To open a new matter, use the <a className="text-navy underline underline-offset-4 hover:text-bone" href="/start-a-matter">Start a Matter</a> form, so I have what I need before we speak.
           </div>
         </div>
       </Section>

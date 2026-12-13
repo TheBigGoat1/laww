@@ -20,7 +20,7 @@ export default function SiteFooter() {
           <Link href="/contact" className="block text-bone hover:text-navy">Contact</Link>
           <Link href="/pricing" className="block text-bone hover:text-navy">Pricing</Link>
           <Link href="/start-a-matter" className="block text-bone hover:text-navy">Start a Matter</Link>
-          <Link href="/terms" className="block text-bone hover:text-navy">Terms of Engagement</Link>
+          <Link href="/terms" className="block text-bone hover:text-navy">Engagement terms</Link>
         </div>
       </div>
       <div className="border-t border-line">

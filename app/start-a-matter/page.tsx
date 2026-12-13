@@ -10,14 +10,14 @@ export default function StartAMatter() {
     <>
       <PageHeader
         kicker="Start a Matter"
-        title="Begin your matter or contact me directly"
-        intro="Complete the form and continue on WhatsApp, or call me directly. Your file and documents are handled once the engagement is confirmed in writing."
+        title="Start an enquiry or contact me"
+        intro="Fill in the form and carry on in WhatsApp, or phone me. Files and documents are opened once the engagement is confirmed in writing."
       />
       <Section>
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="min-w-0 lg:col-span-7">
             <h2 className="font-display text-3xl text-bone">Enquiry form</h2>
-            <p className="mt-3 mb-10 text-dim">Briefly tell me what you need. I will reply on WhatsApp.</p>
+            <p className="mt-3 mb-10 text-dim">Tell me what you need in a sentence or two. I reply on WhatsApp.</p>
             <ClientIntakeForm />
           </div>
           <aside className="space-y-10 border border-line bg-surface p-8 md:p-10 lg:col-span-5 lg:self-start">
