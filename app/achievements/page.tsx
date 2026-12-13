@@ -19,11 +19,6 @@ export default function Credentials() {
     <>
       <PageHeader kicker="Credentials" title="Training, admission and standing" />
       <Section>
-        <figure className="mb-14 md:mb-20">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/site-images/education-usc.jpg" alt="Graduates in academic dress outside the USC Gould School of Law" className="aspect-[16/9] w-full object-cover object-[50%_40%]" />
-          <figcaption className="mt-3 text-xs uppercase tracking-[0.2em] text-dim">USC Gould School of Law, Master of Laws (online)</figcaption>
-        </figure>
         <ul className="mb-14 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4 md:mb-20">
           {[
             ["2000", "Bachelor of Laws (LL.B.), School of Law, Kenya"],
