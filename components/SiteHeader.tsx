@@ -10,8 +10,10 @@ export default function SiteHeader() {
         <Link href="/" className="flex min-w-0 items-center gap-3 lg:block">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/logo-scales.png" alt="" aria-hidden="true" className="h-11 w-11 shrink-0 lg:mb-6 lg:h-20 lg:w-20" />
-          <span className="block font-display text-xl leading-none text-bone lg:text-4xl lg:leading-[1.05]">{site.name}</span>
-          <span className="mt-2 block text-[0.65rem] uppercase tracking-[0.28em] text-navy">{site.title}</span>
+          <div className="min-w-0">
+            <span className="block font-display text-xl leading-none text-bone lg:text-4xl lg:leading-[1.05]">{site.name}</span>
+            <span className="mt-2 block text-[0.65rem] uppercase tracking-[0.28em] text-navy">{site.title}</span>
+          </div>
         </Link>
         <details className="group lg:hidden">
           <summary
