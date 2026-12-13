@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ground: #ffffff;
+  --color-surface: #f2f4f8;
+  --color-line: #d5dbe6;
+  --color-bone: #111a2b;
+  --color-dim: #56607a;
+  --color-navy: #1c2f52;
+  --color-navy-deep: #101d38;
+  --font-display: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-bone);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
