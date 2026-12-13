@@ -1,3 +1,5 @@
+import { Suspense } from "react";
+import SiteImage from "@/components/SiteImage";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
@@ -29,6 +31,10 @@ export default function Home() {
               </Link>
             </div>
           </div>
+        </div>
+        <div className="relative h-[360px] overflow-hidden md:h-[560px]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <Suspense fallback={null}><SiteImage slot="hero" alt="Advocate at his desk beside a law book and a bronze statue of Justice" className="h-full w-full object-cover object-[50%_30%]" /></Suspense>
         </div>
       </section>
 
