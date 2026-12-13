@@ -14,14 +14,14 @@ export default function Home() {
   return (
     <>
       <section className="grid border-b border-line lg:grid-cols-12">
-        <div className="flex flex-col justify-center px-6 pb-12 pt-14 md:px-12 md:pt-24 lg:col-span-6 lg:py-28 lg:pl-12 lg:pr-16">
+        <div className="flex flex-col justify-center px-6 pb-12 pt-14 md:px-12 md:pt-24 lg:col-span-6 lg:py-14 lg:pl-12 lg:pr-16 2xl:py-28">
           <p className="text-xs uppercase tracking-[0.3em] text-navy">Advocates of the High Court of Kenya</p>
-          <h1 className="mt-6 font-display text-5xl leading-[1.02] text-bone sm:text-6xl xl:text-7xl">{site.tagline}</h1>
+          <h1 className="mt-6 font-display text-5xl leading-[1.02] text-bone sm:text-6xl lg:text-5xl 2xl:text-7xl">{site.tagline}</h1>
           <p className="mt-8 max-w-md text-base leading-relaxed text-dim md:text-lg">
             I advise individuals on private agreements and personal legal matters, with fees stated upfront and direct
             access to me throughout.
           </p>
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Link href="/contact" className="whitespace-nowrap bg-navy px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-white hover:bg-navy-deep">
               Consultation
             </Link>
