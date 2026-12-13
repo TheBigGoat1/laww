@@ -1,5 +1,3 @@
-import { Suspense } from "react";
-import SiteImage from "@/components/SiteImage";
 import PageHeader from "@/components/PageHeader";
 import Section from "@/components/Section";
 import { site } from "@/lib/site";
@@ -29,7 +27,7 @@ export default function About() {
           <div className="lg:col-span-5">
             <div className="relative aspect-[3/4] overflow-hidden bg-surface lg:sticky lg:top-10">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <Suspense fallback={null}><SiteImage slot="portrait" alt={`${site.name} in gown`} className="h-full w-full object-cover object-center" /></Suspense>
+              <img src="/site-images/about-courtroom-5.jpg" alt="Advocates in robes and wigs seated in a courtroom" className="h-full w-full object-cover object-center" />
             </div>
           </div>
           <div className="space-y-14 leading-relaxed text-bone/85 lg:col-span-7">
