@@ -14,9 +14,9 @@ export default function Home() {
   return (
     <>
       <section className="grid border-b border-line lg:grid-cols-12">
-        <div className="flex flex-col justify-center px-6 pb-12 pt-14 md:px-12 md:pt-24 lg:col-span-6 lg:py-10 lg:pl-12 lg:pr-12 2xl:py-28">
+        <div className="flex flex-col justify-center px-6 pb-12 pt-14 md:px-12 md:pt-24 lg:col-span-6 lg:py-10 lg:pl-12 lg:pr-12 2xl:py-10 [@media(max-height:960px)]:py-6">
           <p className="text-xs uppercase tracking-[0.3em] text-navy">Advocates of the High Court of Kenya</p>
-          <h1 className="mt-6 font-display text-5xl leading-[1.02] text-bone sm:text-6xl lg:text-4xl xl:text-5xl 2xl:text-7xl">{site.tagline}</h1>
+          <h1 className="mt-6 font-display text-5xl leading-[1.02] text-bone sm:text-6xl lg:text-4xl xl:text-5xl 2xl:text-6xl">{site.tagline}</h1>
           <p className="mt-8 max-w-md text-base leading-relaxed text-dim md:text-lg">
             I advise individuals on private agreements and personal legal matters, with fees stated upfront and direct
             access to me throughout.
