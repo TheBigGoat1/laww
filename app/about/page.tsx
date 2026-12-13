@@ -25,10 +25,6 @@ export default function About() {
         intro="Candour, courtesy, privacy and workable answers guide every matter."
       />
       <Section>
-        <div className="mb-14 overflow-hidden md:mb-20">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/site-images/about-courtroom.png" alt="Advocates in robes and wigs seated in a courtroom" className="block aspect-[16/9] h-auto w-full object-cover" />
-        </div>
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="relative aspect-[3/4] overflow-hidden bg-surface lg:sticky lg:top-10">
