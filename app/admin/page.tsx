@@ -44,7 +44,7 @@ async function AdminInner({ searchParams }: { searchParams: SP }) {
             Password
             <input required type="password" name="password" className={field} autoComplete="current-password" />
           </label>
-          <button type="submit" className="bg-navy px-6 py-3 text-white hover:bg-navy-deep">Sign in</button>
+          <button type="submit" className="bg-copper px-6 py-3 text-white hover:bg-copper-deep">Sign in</button>
           {sp.error && <p className="text-sm text-red-700">Incorrect password.</p>}
         </form>
       </main>
@@ -79,7 +79,7 @@ async function AdminInner({ searchParams }: { searchParams: SP }) {
             <textarea name="caption" rows={3} maxLength={400} className={field} />
           </label>
           <div className="md:col-span-2">
-            <button type="submit" className="bg-navy px-6 py-3 text-white hover:bg-navy-deep">Upload</button>
+            <button type="submit" className="bg-copper px-6 py-3 text-white hover:bg-copper-deep">Upload</button>
           </div>
         </form>
       </section>
@@ -102,7 +102,7 @@ async function AdminInner({ searchParams }: { searchParams: SP }) {
                     Caption
                     <textarea name="caption" rows={2} maxLength={400} defaultValue={d.caption} className={field} />
                   </label>
-                  <button type="submit" className="bg-navy px-5 py-2 text-sm text-white hover:bg-navy-deep">Save changes</button>
+                  <button type="submit" className="bg-copper px-5 py-2 text-sm text-white hover:bg-copper-deep">Save changes</button>
                 </form>
                 <form method="post" action={`/api/admin/documents/${d.id}/delete`}>
                   <DeleteButton title={d.title} />

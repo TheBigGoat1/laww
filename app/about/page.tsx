@@ -61,7 +61,7 @@ export default function About() {
               <div>
                 <h2 className="font-display text-3xl text-bone">Affiliation</h2>
                 <p className="mt-5">
-                  <a className="text-navy underline underline-offset-4 hover:text-bone" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">
+                  <a className="text-copper underline underline-offset-4 hover:text-bone" href={site.affiliation.href} target="_blank" rel="noopener noreferrer">
                     {site.affiliation.label}
                   </a>
                 </p>

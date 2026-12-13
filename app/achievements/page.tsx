@@ -27,7 +27,7 @@ export default function Credentials() {
             ["Notary", "Notary Public and Commissioner for Oaths, Kenya"],
           ].map(([big, label]) => (
             <li key={big} className="bg-ground p-8">
-              <p className="font-display text-3xl text-navy md:text-4xl">{big}</p>
+              <p className="font-display text-3xl text-copper md:text-4xl">{big}</p>
               <p className="mt-4 text-sm leading-relaxed text-dim">{label}</p>
             </li>
           ))}
@@ -36,17 +36,17 @@ export default function Credentials() {
           <ul className="border-t border-line lg:col-span-7">
             {credentials.map((c, i) => (
               <li key={c} className="grid grid-cols-[2.5rem_1fr] gap-4 border-b border-line py-6 text-bone/85">
-                <span aria-hidden="true" className="font-display text-lg text-navy">{String(i + 1).padStart(2, "0")}</span>
+                <span aria-hidden="true" className="font-display text-lg text-copper">{String(i + 1).padStart(2, "0")}</span>
                 <span>{c}</span>
               </li>
             ))}
           </ul>
-          <div className="border-l-2 border-navy bg-surface p-8 md:p-10 lg:col-span-5 lg:self-start">
+          <div className="border-l-2 border-copper bg-surface p-8 md:p-10 lg:col-span-5 lg:self-start">
             <p className="font-display text-2xl text-bone">Advocate of the High Court of Kenya</p>
             <p className="mt-4 text-sm text-bone/85">LSK roll number: {site.lskNumber}</p>
             <p className="mt-6 border-t border-line pt-6 text-sm leading-relaxed text-dim">
               You can confirm my standing directly with the{" "}
-              <a className="text-navy underline underline-offset-4 hover:text-bone" href="https://lsk.or.ke/" target="_blank" rel="noopener noreferrer">
+              <a className="text-copper underline underline-offset-4 hover:text-bone" href="https://lsk.or.ke/" target="_blank" rel="noopener noreferrer">
                 Law Society of Kenya
               </a>
               . Please check before engaging me, as the Society's register is the authoritative record.
