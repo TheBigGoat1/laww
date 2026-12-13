@@ -1,8 +1,8 @@
-// Placeholder content. Replace with verified details before launch.
+﻿// Placeholder content. Replace with verified details before launch.
 export const site = {
   name: "Alibhai Shamsudin Advocates",
   title: "Legal Practitioner",
-  tagline: "Considered agreements, drafted with precision and care.",
+  tagline: "Clear terms for private matters, written with care.",
   whatsapp: "+254 752 004316",
   whatsappLink: "https://wa.me/254752004316",
   callLink: "tel:+254752004316",
