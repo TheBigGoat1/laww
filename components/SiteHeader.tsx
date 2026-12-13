@@ -49,7 +49,7 @@ export default function SiteHeader() {
       </nav>
       <Link
         href="/contact"
-        className="mt-8 hidden bg-navy px-5 py-4 text-center text-xs uppercase tracking-[0.2em] text-white transition-colors duration-200 hover:bg-navy-deep lg:block"
+        className="whitespace-nowrap mt-8 hidden bg-navy px-5 py-4 text-center text-xs uppercase tracking-[0.2em] text-white transition-colors duration-200 hover:bg-navy-deep lg:block"
       >
         Book a consultation
       </Link>

@@ -23,10 +23,10 @@ export default function Home() {
               access to me throughout.
             </p>
             <div className="flex flex-col gap-3 sm:flex-row md:col-span-6 md:justify-end">
-              <Link href="/contact" className="bg-navy px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-white hover:bg-navy-deep">
+              <Link href="/contact" className="whitespace-nowrap bg-navy px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-white hover:bg-navy-deep">
                 Arrange a consultation
               </Link>
-              <Link href="/pricing" className="border border-bone/40 px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-bone hover:border-navy hover:text-navy">
+              <Link href="/pricing" className="whitespace-nowrap border border-bone/40 px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-bone hover:border-navy hover:text-navy">
                 See fees
               </Link>
             </div>

@@ -68,7 +68,7 @@ export default function ClientIntakeForm() {
         <textarea required name="details" rows={5} className={field} placeholder="Summarise your situation here. Please do not attach documents." />
       </label>
       <div className="md:col-span-2 flex flex-col gap-4">
-        <button type="submit" className="w-full bg-navy px-8 py-3.5 text-sm uppercase tracking-[0.14em] text-white hover:bg-navy-deep sm:w-fit">
+        <button type="submit" className="whitespace-nowrap w-full bg-navy px-8 py-3.5 text-sm uppercase tracking-[0.14em] text-white hover:bg-navy-deep sm:w-fit">
           Continue to WhatsApp
         </button>
         {status === "copied" && (

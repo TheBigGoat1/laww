@@ -24,7 +24,7 @@ export default function StartAMatter() {
             <div>
               <h3 className="font-display text-xl text-bone">Message me directly</h3>
               <p className="mt-2 text-sm text-dim">{site.whatsapp}</p>
-              <a href={site.whatsappLink} target="_blank" rel="noopener noreferrer" className="mt-5 inline-block bg-navy px-6 py-3 text-sm uppercase tracking-[0.14em] text-white hover:bg-navy-deep">
+              <a href={site.whatsappLink} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap mt-5 inline-block bg-navy px-6 py-3 text-sm uppercase tracking-[0.14em] text-white hover:bg-navy-deep">
                 WhatsApp me
               </a>
             </div>
