@@ -6,6 +6,8 @@ export default function SiteFooter() {
     <footer className="border-t border-line bg-surface">
       <div className="grid gap-12 px-6 py-14 md:grid-cols-3 md:px-12 md:py-20">
         <div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo-scales.png" alt="" aria-hidden="true" className="mb-5 h-16 w-16" />
           <p className="font-display text-3xl leading-tight text-bone">{site.name}</p>
           <p className="mt-2 text-xs uppercase tracking-[0.24em] text-navy">{site.title}</p>
           <p className="mt-6 text-sm text-dim">Law Society of Kenya No. {site.lskNumber}</p>

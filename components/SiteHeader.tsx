@@ -7,7 +7,9 @@ export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-ground lg:flex lg:h-screen lg:flex-col lg:justify-between lg:border-b-0 lg:border-r lg:px-9 lg:py-10">
       <div className="flex items-center justify-between gap-4 px-5 py-4 lg:block lg:p-0">
-        <Link href="/" className="min-w-0">
+        <Link href="/" className="flex min-w-0 items-center gap-3 lg:block">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo-scales.png" alt="" aria-hidden="true" className="h-11 w-11 shrink-0 lg:mb-6 lg:h-20 lg:w-20" />
           <span className="block font-display text-xl leading-none text-bone lg:text-4xl lg:leading-[1.05]">{site.name}</span>
           <span className="mt-2 block text-[0.65rem] uppercase tracking-[0.28em] text-navy">{site.title}</span>
         </Link>

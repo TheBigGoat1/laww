@@ -23,7 +23,7 @@ export default function Home() {
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Link href="/contact" className="whitespace-nowrap bg-navy px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-white hover:bg-navy-deep">
-              Arrange a consultation
+              Consultation
             </Link>
             <Link href="/pricing" className="whitespace-nowrap border border-bone/40 px-6 py-4 text-center text-sm uppercase tracking-[0.16em] text-bone hover:border-navy hover:text-navy">
               See fees
