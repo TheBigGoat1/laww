@@ -2,7 +2,7 @@ import { promises as fs } from "fs";
 import path from "path";
 
 export const SLOTS = {
-  portrait: { label: "Portrait (Home and About pages)", fallback: "/gown.jpg" },
+  portrait: { label: "Portrait (Home and About pages)", fallback: "/site-images/hero-desk.jpg" },
   hero: { label: "Home hero image", fallback: "/site-images/hero-desk.jpg" },
 } as const;
 export type SlotName = keyof typeof SLOTS;
