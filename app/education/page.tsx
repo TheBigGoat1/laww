@@ -5,7 +5,7 @@ export const metadata = { title: "Education" };
 
 const degrees = [
   ["2000", "Bachelor of Laws (LL.B.)", "School of Law, Kenya"],
-  ["LL.M.", "Master of Laws (online)", "USC Gould School of Law, United States"],
+  ["LL.M.", "Master of Laws", "UC Berkeley School of Law, United States"],
   ["2024", "Juris Doctor (online), enrolled", "Case Western Reserve University"],
 ];
 
@@ -17,11 +17,11 @@ export default function Education() {
         <figure className="mb-14 md:mb-20">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/site-images/education-graduates.jpg"
+            src="/site-images/education-graduates-11.jpg"
             alt="Graduates in red academic dress at a commencement ceremony"
-            className="aspect-[16/9] w-full object-cover object-[50%_35%]"
+            className="aspect-[1022/685] w-full object-cover"
           />
-          <figcaption className="mt-3 text-xs uppercase tracking-[0.2em] text-dim">Commencement, USC Gould School of Law</figcaption>
+          <figcaption className="mt-3 text-xs uppercase tracking-[0.2em] text-dim">Commencement ceremony</figcaption>
         </figure>
         <ul className="grid gap-px bg-line md:grid-cols-3">
           {degrees.map(([year, title, school]) => (

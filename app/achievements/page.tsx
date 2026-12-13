@@ -6,7 +6,7 @@ export const metadata = { title: "Credentials" };
 
 const credentials = [
   "Bachelor of Laws (LL.B.), School of Law, Kenya, 2000",
-  "Master of Laws (LL.M.), online, USC Gould School of Law, United States",
+  "Master of Laws (LL.M.), UC Berkeley School of Law, United States",
   "Enrolled to practise in Kenya through the Law Society of Kenya",
   "Practising Certificate, Law Society of Kenya: 2026, active",
   "Commissioner for Oaths, Kenya",
@@ -22,7 +22,7 @@ export default function Credentials() {
         <ul className="mb-14 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4 md:mb-20">
           {[
             ["2000", "Bachelor of Laws (LL.B.), School of Law, Kenya"],
-            ["LL.M.", "Master of Laws, online, USC Gould School of Law, United States"],
+            ["LL.M.", "Master of Laws, UC Berkeley School of Law, United States"],
             ["2026", "Practising Certificate, Law Society of Kenya, active"],
             ["Notary", "Notary Public and Commissioner for Oaths, Kenya"],
           ].map(([big, label]) => (
@@ -45,7 +45,7 @@ export default function Credentials() {
             <figure className="mb-8">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/site-images/education-graduates.jpg" alt="Graduates in red academic dress at a commencement ceremony" className="aspect-[4/3] w-full object-cover object-[50%_35%]" />
-              <figcaption className="mt-3 text-xs uppercase tracking-[0.2em] text-dim">USC Gould School of Law, Master of Laws (online)</figcaption>
+              <figcaption className="mt-3 text-xs uppercase tracking-[0.2em] text-dim">UC Berkeley School of Law, Master of Laws</figcaption>
             </figure>
             <div className="border-l-2 border-navy bg-surface p-8 md:p-10">
             <p className="font-display text-2xl text-bone">Advocate of the High Court of Kenya</p>

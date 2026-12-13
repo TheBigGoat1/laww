@@ -6,7 +6,7 @@ export const metadata = { title: "About" };
 
 const credentials = [
   "Bachelor of Laws (LL.B.), School of Law, Kenya, 2000",
-  "Master of Laws (LL.M.), online, USC Gould School of Law, United States",
+  "Master of Laws (LL.M.), UC Berkeley School of Law, United States",
   "Enrolled to practise in Kenya through the Law Society of Kenya",
   "Practising Certificate, Law Society of Kenya: 2026, active",
   "Commissioner for Oaths, Kenya",
