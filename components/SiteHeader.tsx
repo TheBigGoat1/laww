@@ -14,7 +14,7 @@ export default function SiteHeader() {
         <details className="group lg:hidden">
           <summary
             aria-label="Open or close menu"
-            className="flex h-11 w-11 cursor-pointer list-none items-center justify-center border border-line text-bone transition-colors duration-200 group-open:border-navy group-open:bg-navy group-open:text-white [&::-webkit-details-marker]:hidden"
+            className="flex h-11 w-11 cursor-pointer list-none items-center justify-center border border-line text-bone transition-colors duration-200 hover:border-navy hover:text-navy focus-visible:outline-2 focus-visible:outline-navy active:border-navy active:bg-navy active:text-white group-open:border-navy group-open:bg-navy group-open:text-white [&::-webkit-details-marker]:hidden"
           >
             <svg className="h-5 w-5 group-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
               <path d="M4 7h16M4 12h16M4 17h16" />
