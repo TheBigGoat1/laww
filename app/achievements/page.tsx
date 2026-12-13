@@ -19,11 +19,6 @@ export default function Credentials() {
     <>
       <PageHeader kicker="Credentials" title="Training, admission and standing" />
       <Section>
-        <figure className="mb-14 md:mb-20">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/site-images/education-graduates.jpg" alt="Graduates in red academic dress at a commencement ceremony" className="aspect-[16/9] w-full object-cover object-[50%_35%]" />
-          <figcaption className="mt-3 text-xs uppercase tracking-[0.2em] text-dim">USC Gould School of Law, Master of Laws (online)</figcaption>
-        </figure>
         <ul className="mb-14 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-4 md:mb-20">
           {[
             ["2000", "Bachelor of Laws (LL.B.), School of Law, Kenya"],
@@ -46,7 +41,13 @@ export default function Credentials() {
               </li>
             ))}
           </ul>
-          <div className="border-l-2 border-navy bg-surface p-8 md:p-10 lg:col-span-5 lg:self-start">
+          <div className="lg:col-span-5 lg:self-start">
+            <figure className="mb-8">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/site-images/education-graduates.jpg" alt="Graduates in red academic dress at a commencement ceremony" className="aspect-[4/3] w-full object-cover object-[50%_35%]" />
+              <figcaption className="mt-3 text-xs uppercase tracking-[0.2em] text-dim">USC Gould School of Law, Master of Laws (online)</figcaption>
+            </figure>
+            <div className="border-l-2 border-navy bg-surface p-8 md:p-10">
             <p className="font-display text-2xl text-bone">Advocate of the High Court of Kenya</p>
             <p className="mt-4 text-sm text-bone/85">LSK roll number: {site.lskNumber}</p>
             <p className="mt-6 border-t border-line pt-6 text-sm leading-relaxed text-dim">
@@ -56,6 +57,7 @@ export default function Credentials() {
               </a>
               . Please check before engaging me, as the Society's register is the authoritative record.
             </p>
+            </div>
           </div>
         </div>
       </Section>
