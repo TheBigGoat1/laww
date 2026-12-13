@@ -34,13 +34,14 @@ export default function About() {
             <div>
               <h2 className="font-display text-3xl text-bone">Profile</h2>
               <p className="mt-5">
-                My name is Alibhai Shamsudin. I practise law in Kenya on a current Practising Certificate, and I work with
-                individuals on private contracts, couples' arrangements, property paperwork, oaths and notarial
-                certificates, always explaining each step in plain terms.
+                I am an advocate of the High Court of Kenya, practising on a current Practising Certificate for 2026. I bring
+                a Kenyan law degree and an LL.M. to every matter, and I take on private contracts, couples' arrangements,
+                property paperwork, oaths and notarial certificates with a single aim: to leave you certain of where you stand.
               </p>
               <p className="mt-4">
-                You may raise your matter in Arabic, English or Swahili, whichever you find easiest. I am also a
-                lawyer with Lawyers4Arabs, a network linking Arabic-speaking lawyers with clients across the region.
+                Clients are welcome to raise their matter in Arabic, English or Swahili. I am also a lawyer with Lawyers4Arabs,
+                a network that connects Arabic-speaking lawyers with clients across the region, so the language of your case
+                is never a barrier.
               </p>
             </div>
             <div>
