@@ -7,7 +7,7 @@ export const site = {
   whatsappLink: "https://wa.me/254752004316",
   callLink: "tel:+254752004316",
   lskNumber: "P.105/4296/00",
-  hours: "Office hours: Monday to Friday, 9am to 2pm. Saturday, 8am to 1pm. Sunday closed.",
+  hours: "Office hours: Monday to Friday, 9am to 6pm. Saturday and Sunday closed.",
   email: "alibhaishamsudiadvocates@gmail.com",
   emailLink: "mailto:alibhaishamsudiadvocates@gmail.com",
   location: "Nairobi, Europe and Arabian countries",
