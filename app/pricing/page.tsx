@@ -8,7 +8,7 @@ const tiers = [
   { service: "First consultation", includes: "45-minute session on your situation and choices", basis: "Per session", fee: "$160" },
   { service: "Couples' agreement", includes: "Drafting, one round of changes, and a clean copy for signing", basis: "Fixed fee", fee: "From $350" },
   { service: "Pre-nuptial agreement", includes: "Drafted for both parties, with each side briefed", basis: "Fixed fee", fee: "From $500" },
-  { service: "Property agreement", includes: "Sale, purchase or lease terms, drafted or reviewed", basis: "Fixed fee", fee: "From $600" },
+  { service: "Property agreement", includes: "Sale, purchase or lease terms, drafted or reviewed", basis: "Fixed fee", fee: "From $500" },
   { service: "Contract drafting", includes: "Agreement written to your brief", basis: "Fixed fee", fee: "From $250" },
   { service: "Contract review", includes: "Written review that names risks and proposes edits", basis: "Hourly", fee: "$175 per hour" },
   { service: "Oath or affidavit", includes: "Oath administered and signature witnessed", basis: "Per document", fee: "$150" },

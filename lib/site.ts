@@ -10,7 +10,7 @@ export const site = {
   hours: "Office hours: Monday to Friday, 9am to 2pm. Saturday, 8am to 1pm. Sunday closed.",
   email: "alibhaishamsudiadvocates@gmail.com",
   emailLink: "mailto:alibhaishamsudiadvocates@gmail.com",
-  location: "Kenya, Europe and the Arab region",
+  location: "Nairobi, Kenya",
   affiliation: { label: "Lawyer with Lawyers4Arabs", href: "https://lawyers4arabs.com/" },
   // Filled in only after your practising status and regulator rules are confirmed.
   credentials: [] as string[],
