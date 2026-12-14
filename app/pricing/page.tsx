@@ -5,10 +5,10 @@ export const metadata = { title: "Pricing" };
 
 // Proposed USD fees. Confirm each figure before launch.
 const tiers = [
-  { service: "First consultation", includes: "45-minute session on your situation and choices", basis: "Per session", fee: "$160" },
+  { service: "First consultation", includes: "45-minute session on your situation and choices", basis: "Per person", fee: "$150" },
   { service: "Couples' agreement", includes: "Drafting, one round of changes, and a clean copy for signing", basis: "Fixed fee", fee: "From $350" },
-  { service: "Pre-nuptial agreement", includes: "Drafted for both parties, with each side briefed", basis: "Fixed fee", fee: "From $500" },
-  { service: "Property agreement", includes: "Sale, purchase or lease terms, drafted or reviewed", basis: "Fixed fee", fee: "From $500" },
+  { service: "Pre-nuptial agreement", includes: "Drafted for both parties, with each side briefed", basis: "Fixed fee", fee: "From $450" },
+  { service: "Property agreement", includes: "Sale, purchase or lease terms, drafted or reviewed", basis: "Fixed fee", fee: "From $450" },
   { service: "Contract drafting", includes: "Agreement written to your brief", basis: "Fixed fee", fee: "From $250" },
   { service: "Contract review", includes: "Written review that names risks and proposes edits", basis: "Hourly", fee: "$175 per hour" },
   { service: "Oath or affidavit", includes: "Oath administered and signature witnessed", basis: "Per document", fee: "$150" },
@@ -44,7 +44,8 @@ export default function Pricing() {
           ))}
         </ul>
         <p className="mt-10 text-sm text-dim">
-          Quotes are in US dollars, and complex matters are priced in advance. Oath and notarial fees follow the
+          Quotes are in US dollars. Every service totals no more than $600 from consultation to completion, including
+          the $150 consultation charged per person. Complex matters are priced in advance. Oath and notarial fees follow the
           applicable regulations where they apply.
         </p>
       </Section>
